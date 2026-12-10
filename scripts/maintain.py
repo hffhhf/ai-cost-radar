@@ -45,7 +45,10 @@ def ping_indexnow(config: dict, new_urls: list[str]) -> str:
     req = urllib.request.Request(
         "https://api.indexnow.org/indexnow",
         data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json; charset=utf-8"},
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "User-Agent": f"AICostRadar-Bot/1.0 (+{site_url}/)",
+        },
         method="POST",
     )
     try:
