@@ -41,7 +41,8 @@
       "q4_gb": 23.2,
       "q8_gb": 41.2,
       "fp16_gb": 77.8,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.9635
   },
@@ -755,10 +756,10 @@
     "context_length": 1048576,
     "context_label": "1M",
     "modality": "text+image+video->text",
-    "input_per_m": 0.15,
-    "output_per_m": 0.6,
-    "cache_per_m": 0.015,
-    "blended_per_m": 0.2625,
+    "input_per_m": 0.075,
+    "output_per_m": 0.3,
+    "cache_per_m": 0.0075,
+    "blended_per_m": 0.13125,
     "is_free": false,
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "created": 1792379569,
@@ -1867,7 +1868,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.8672
   },
@@ -1893,7 +1895,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.8672
   },
@@ -2059,7 +2062,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.863
   },
@@ -2085,7 +2089,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.863
   },
@@ -2791,7 +2796,8 @@
       "q4_gb": 342.5,
       "q8_gb": 618.0,
       "fp16_gb": 1185.0,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.8055
   },
@@ -3125,10 +3131,10 @@
     "context_length": 262144,
     "context_label": "256K",
     "modality": "text+image+video->text",
-    "input_per_m": 0.116,
-    "output_per_m": 0.869,
-    "cache_per_m": 0.104,
-    "blended_per_m": 0.30425,
+    "input_per_m": 0.12,
+    "output_per_m": 0.9,
+    "cache_per_m": 0.108,
+    "blended_per_m": 0.315,
     "is_free": false,
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "created": 1777260255,
@@ -3137,7 +3143,8 @@
       "q4_gb": 23.2,
       "q8_gb": 41.2,
       "fp16_gb": 77.8,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.7726
   },
@@ -3203,7 +3210,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.7726
   },
@@ -3317,10 +3325,10 @@
     "context_length": 1048576,
     "context_label": "1M",
     "modality": "text->text",
-    "input_per_m": 0.78768,
-    "output_per_m": 1.5569,
+    "input_per_m": 0.77754,
+    "output_per_m": 1.5781,
     "cache_per_m": 0.2,
-    "blended_per_m": 0.979985,
+    "blended_per_m": 0.97768,
     "is_free": false,
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "created": 1777000679,
@@ -3449,7 +3457,8 @@
       "q4_gb": 17.6,
       "q8_gb": 31.1,
       "fp16_gb": 58.4,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.7523
   },
@@ -3475,7 +3484,8 @@
       "q4_gb": 20.7,
       "q8_gb": 36.7,
       "fp16_gb": 69.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.7515
   },
@@ -3781,7 +3791,8 @@
       "q4_gb": 75.9,
       "q8_gb": 136.4,
       "fp16_gb": 260.5,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.7325
   },
@@ -3795,10 +3806,10 @@
     "context_length": 262144,
     "context_label": "256K",
     "modality": "text+image+video->text",
-    "input_per_m": 0.083,
-    "output_per_m": 0.122,
-    "cache_per_m": 0.075,
-    "blended_per_m": 0.09275,
+    "input_per_m": 0.085,
+    "output_per_m": 0.125,
+    "cache_per_m": 0.0765,
+    "blended_per_m": 0.095,
     "is_free": false,
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "created": 1773152396,
@@ -3807,7 +3818,8 @@
       "q4_gb": 7.1,
       "q8_gb": 12.1,
       "fp16_gb": 21.8,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.7315
   },
@@ -3953,7 +3965,8 @@
       "q4_gb": 23.2,
       "q8_gb": 41.2,
       "fp16_gb": 77.8,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.7205
   },
@@ -3979,7 +3992,8 @@
       "q4_gb": 77.1,
       "q8_gb": 138.6,
       "fp16_gb": 264.8,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.7205
   },
@@ -4005,7 +4019,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.7205
   },
@@ -4171,7 +4186,8 @@
       "q4_gb": 247.6,
       "q8_gb": 446.6,
       "fp16_gb": 856.0,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.7122
   },
@@ -4437,7 +4453,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.6573
   },
@@ -4623,7 +4640,8 @@
       "q4_gb": 6.5,
       "q8_gb": 11.0,
       "fp16_gb": 19.7,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.6468
   },
@@ -4649,7 +4667,8 @@
       "q4_gb": 3.4,
       "q8_gb": 5.4,
       "fp16_gb": 8.9,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.6468
   },
@@ -4675,7 +4694,8 @@
       "q4_gb": 6.5,
       "q8_gb": 11.0,
       "fp16_gb": 19.7,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.6468
   },
@@ -4701,7 +4721,8 @@
       "q4_gb": 10.2,
       "q8_gb": 17.7,
       "fp16_gb": 32.6,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.6468
   },
@@ -4907,7 +4928,8 @@
       "q4_gb": 13.9,
       "q8_gb": 24.4,
       "fp16_gb": 45.5,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.6175
   },
@@ -4973,7 +4995,8 @@
       "q4_gb": 6.5,
       "q8_gb": 11.0,
       "fp16_gb": 19.7,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.6046
   },
@@ -5019,7 +5042,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.5979
   },
@@ -5145,7 +5169,8 @@
       "q4_gb": 147.2,
       "q8_gb": 265.2,
       "fp16_gb": 507.8,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.5867
   },
@@ -5211,7 +5236,8 @@
       "q4_gb": 51.1,
       "q8_gb": 91.6,
       "fp16_gb": 174.5,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.5761
   },
@@ -5377,7 +5403,8 @@
       "q4_gb": 13.9,
       "q8_gb": 24.4,
       "fp16_gb": 45.5,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.5441
   },
@@ -5403,7 +5430,8 @@
       "q4_gb": 13.9,
       "q8_gb": 24.4,
       "fp16_gb": 45.5,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.5441
   },
@@ -5429,7 +5457,8 @@
       "q4_gb": 75.9,
       "q8_gb": 136.4,
       "fp16_gb": 260.5,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.5441
   },
@@ -5455,7 +5484,8 @@
       "q4_gb": 75.9,
       "q8_gb": 136.4,
       "fp16_gb": 260.5,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.5441
   },
@@ -5561,7 +5591,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.5397
   },
@@ -5587,7 +5618,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.5381
   },
@@ -5653,7 +5685,8 @@
       "q4_gb": 299.1,
       "q8_gb": 539.6,
       "fp16_gb": 1034.5,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.5323
   },
@@ -5699,7 +5732,8 @@
       "q4_gb": 147.2,
       "q8_gb": 265.2,
       "fp16_gb": 507.8,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 142.5312
   },
@@ -5725,7 +5759,8 @@
       "q4_gb": 16.4,
       "q8_gb": 28.9,
       "fp16_gb": 54.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.5044
   },
@@ -5811,7 +5846,8 @@
       "q4_gb": 8.9,
       "q8_gb": 15.4,
       "fp16_gb": 28.3,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.4598
   },
@@ -5837,7 +5873,8 @@
       "q4_gb": 21.3,
       "q8_gb": 37.8,
       "fp16_gb": 71.3,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.4588
   },
@@ -6003,7 +6040,8 @@
       "q4_gb": 12.0,
       "q8_gb": 21.0,
       "fp16_gb": 39.0,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.4388
   },
@@ -6069,7 +6107,8 @@
       "q4_gb": 16.4,
       "q8_gb": 28.9,
       "fp16_gb": 54.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.4224
   },
@@ -6095,7 +6134,8 @@
       "q4_gb": 4.0,
       "q8_gb": 6.5,
       "fp16_gb": 11.1,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.4191
   },
@@ -6121,7 +6161,8 @@
       "q4_gb": 8.9,
       "q8_gb": 15.4,
       "fp16_gb": 28.3,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.419
   },
@@ -6167,7 +6208,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.4176
   },
@@ -6213,7 +6255,8 @@
       "q4_gb": 46.1,
       "q8_gb": 82.6,
       "fp16_gb": 157.3,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.3841
   },
@@ -6279,7 +6322,8 @@
       "q4_gb": 44.9,
       "q8_gb": 80.4,
       "fp16_gb": 153.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.3351
   },
@@ -6385,7 +6429,8 @@
       "q4_gb": 3.4,
       "q8_gb": 5.4,
       "fp16_gb": 8.9,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.2722
   },
@@ -6471,7 +6516,8 @@
       "q4_gb": 6.5,
       "q8_gb": 11.0,
       "fp16_gb": 19.7,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 142.2169
   },
@@ -6497,7 +6543,8 @@
       "q4_gb": 44.9,
       "q8_gb": 80.4,
       "fp16_gb": 153.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 142.2169
   },
@@ -6803,7 +6850,8 @@
       "q4_gb": 16.4,
       "q8_gb": 28.9,
       "fp16_gb": 54.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 132.6184
   },
@@ -6869,7 +6917,8 @@
       "q4_gb": 10.2,
       "q8_gb": 17.7,
       "fp16_gb": 32.6,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 132.4588
   },
@@ -6895,7 +6944,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 132.4588
   },
@@ -6921,7 +6971,8 @@
       "q4_gb": 16.4,
       "q8_gb": 28.9,
       "fp16_gb": 54.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 132.3826
   },
@@ -6967,7 +7018,8 @@
       "q4_gb": 21.3,
       "q8_gb": 37.8,
       "fp16_gb": 71.3,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 132.3137
   },
@@ -6993,7 +7045,8 @@
       "q4_gb": 46.1,
       "q8_gb": 82.6,
       "fp16_gb": 157.3,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 132.267
   },
@@ -7019,7 +7072,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 132.2083
   },
@@ -7065,7 +7119,8 @@
       "q4_gb": 23.2,
       "q8_gb": 41.2,
       "fp16_gb": 77.8,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.9635
   },
@@ -7171,7 +7226,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.8672
   },
@@ -7217,7 +7273,8 @@
       "q4_gb": 342.5,
       "q8_gb": 618.0,
       "fp16_gb": 1185.0,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 127.8055
   },
@@ -7243,7 +7300,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.7739
   },
@@ -7269,7 +7327,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.7726
   },
@@ -7315,7 +7374,8 @@
       "q4_gb": 17.6,
       "q8_gb": 31.1,
       "fp16_gb": 58.4,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.7523
   },
@@ -7341,7 +7401,8 @@
       "q4_gb": 17.6,
       "q8_gb": 31.1,
       "fp16_gb": 58.4,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.7523
   },
@@ -7367,7 +7428,8 @@
       "q4_gb": 20.7,
       "q8_gb": 36.7,
       "fp16_gb": 69.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.7515
   },
@@ -7393,7 +7455,8 @@
       "q4_gb": 20.7,
       "q8_gb": 36.7,
       "fp16_gb": 69.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.7515
   },
@@ -7419,7 +7482,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 127.7205
   },
@@ -7665,7 +7729,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 62.9522
   },
@@ -7791,7 +7856,8 @@
       "q4_gb": 2.6,
       "q8_gb": 3.9,
       "fp16_gb": 6.2,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 62.9401
   },
@@ -7837,7 +7903,8 @@
       "q4_gb": 41.8,
       "q8_gb": 74.8,
       "fp16_gb": 142.2,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 62.9382
   },
@@ -7943,7 +8010,8 @@
       "q4_gb": 312.1,
       "q8_gb": 563.1,
       "fp16_gb": 1079.6,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 62.9216
   },
@@ -7969,7 +8037,8 @@
       "q4_gb": 7.1,
       "q8_gb": 12.1,
       "fp16_gb": 21.8,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 62.9213
   },
@@ -7995,7 +8064,8 @@
       "q4_gb": 16.4,
       "q8_gb": 28.9,
       "fp16_gb": 54.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 62.9191
   },
@@ -8201,7 +8271,8 @@
       "q4_gb": 18.2,
       "q8_gb": 32.2,
       "fp16_gb": 60.5,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 62.8975
   },
@@ -8447,7 +8518,8 @@
       "q4_gb": 6.5,
       "q8_gb": 11.0,
       "fp16_gb": 19.7,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 62.8821
   },
@@ -9093,7 +9165,8 @@
       "q4_gb": 16.4,
       "q8_gb": 28.9,
       "fp16_gb": 54.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 62.5893
   },
@@ -9139,7 +9212,8 @@
       "q4_gb": 252.6,
       "q8_gb": 455.6,
       "fp16_gb": 873.2,
-      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra."
+      "hardware_note": "Requires multi-GPU server (2\u00d7\u20138\u00d7 A100/H100) or high-memory Mac Studio Ultra.",
+      "hardware_note_zh": "\u9700\u591a\u5361 GPU \u670d\u52a1\u5668\uff082\u00d7\u20138\u00d7 A100 / H100\uff09\u6216\u5927\u5185\u5b58 Mac Studio Ultra \u90e8\u7f72\uff0c\u4e2d\u5c0f\u56e2\u961f\u5efa\u8bae\u76f4\u63a5\u79df\u7528\u4e91\u7aef GPU \u6216\u8c03\u7528 API\u3002"
     },
     "priority_score": 62.5624
   },
@@ -9165,7 +9239,8 @@
       "q4_gb": 5.8,
       "q8_gb": 9.8,
       "fp16_gb": 17.5,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 62.5321
   },
@@ -9191,7 +9266,8 @@
       "q4_gb": 16.4,
       "q8_gb": 28.9,
       "fp16_gb": 54.1,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 62.5209
   },
@@ -9357,7 +9433,8 @@
       "q4_gb": 8.9,
       "q8_gb": 15.4,
       "fp16_gb": 28.3,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 62.311
   },
@@ -9403,7 +9480,8 @@
       "q4_gb": 2.6,
       "q8_gb": 4.0,
       "fp16_gb": 6.4,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 52.8723
   },
@@ -9429,7 +9507,8 @@
       "q4_gb": 20.1,
       "q8_gb": 35.6,
       "fp16_gb": 67.0,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 52.8723
   },
@@ -9455,7 +9534,8 @@
       "q4_gb": 5.8,
       "q8_gb": 9.8,
       "fp16_gb": 17.5,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 52.8715
   },
@@ -9541,7 +9621,8 @@
       "q4_gb": 14.5,
       "q8_gb": 25.5,
       "fp16_gb": 47.6,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 52.4181
   },
@@ -9567,7 +9648,8 @@
       "q4_gb": 23.8,
       "q8_gb": 42.3,
       "fp16_gb": 79.9,
-      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000."
+      "hardware_note": "Fits on 48GB\u201364GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.",
+      "hardware_note_zh": "\u9002\u5408 48GB\u201364GB Mac Studio / MacBook Pro\uff0c\u6216\u53cc\u5361 24GB \u663e\u5361 / \u5355\u5f20 A6000 \u5de5\u4f5c\u7ad9\u672c\u5730\u90e8\u7f72\u3002"
     },
     "priority_score": 52.4164
   },
@@ -9593,7 +9675,8 @@
       "q4_gb": 6.5,
       "q8_gb": 11.0,
       "fp16_gb": 19.7,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 52.387
   },
@@ -9639,7 +9722,8 @@
       "q4_gb": 6.5,
       "q8_gb": 11.0,
       "fp16_gb": 19.7,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 52.2351
   },
@@ -9665,7 +9749,8 @@
       "q4_gb": 9.6,
       "q8_gb": 16.6,
       "fp16_gb": 30.4,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 51.8826
   },
@@ -9771,7 +9856,8 @@
       "q4_gb": 2.6,
       "q8_gb": 3.9,
       "fp16_gb": 6.2,
-      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090."
+      "hardware_note": "Runs smoothly on 16GB\u201324GB Unified Memory (Mac Mini M4) or single RTX 4070/4090.",
+      "hardware_note_zh": "\u53ef\u5728 16GB\u201324GB \u7edf\u4e00\u5185\u5b58\uff08\u5982 Mac mini M4\uff09\u6216\u5355\u5f20 RTX 4070 / 4090 \u663e\u5361\u4e0a\u6d41\u7545\u672c\u5730\u90e8\u7f72\u8fd0\u884c\u3002"
     },
     "priority_score": 47.9401
   },

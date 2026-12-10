@@ -1,6 +1,9 @@
 # AI Cost Radar — 零成本全自动获客与变现上线指南
 
-本项目是一套**零服务器成本、零付费 API 成本、云端每天自动更新并主动推送到搜索引擎**的英文程序化 SEO（Programmatic SEO）工具矩阵站：**AI Cost Radar（全球大模型 API 成本与本地显存回本计算器）**。
+本项目是一套**零服务器成本、零付费 API 成本、云端每天自动更新并主动推送到必应/搜索引擎**的**中英双语 1,250+ 页**程序化 SEO（Programmatic SEO）工具矩阵站：**AI Cost Radar（全球大模型 API 成本与本地显存回本计算器）**。
+
+- **英文国际站**：`https://hffhhf.github.io/ai-cost-radar/`（625 页）
+- **中文国内获客站**：`https://hffhhf.github.io/ai-cost-radar/zh/`（625 页，直推必应中国 `cn.bing.com` 免备案收录）
 
 ---
 
@@ -29,11 +32,21 @@
    - 完成后，`.github/workflows/daily-deploy.yml` 就会每天自动在云端抓最新数据、构建 600+ 个页面并免费发布上线！（即使你的 Mac 关机也会 24 小时照常运行）。
    - *（进阶可选）* 也可以把该 GitHub 仓库一键连接到 **Cloudflare Pages**，获得全球极速 CDN 与 `https://你的名字.pages.dev` 免费域名。
 
-### 第 2 步：注册联盟账号并填入你的专属推广链接
-去以下任一联盟后台免费注册，拿到你的专属推广链接后，打开 [`config/monetization.json`](./config/monetization.json) 替换 `url` 字段即可（或者直接把你的推广链接发给我，我帮你填好并自动重新部署全站 600+ 页面）：
-- **Hostinger Affiliate**（推荐，VPS 单笔佣金 40%+，支持 PayPal / 银行电汇）
-- **Impact.com / CJ 联盟 → 申请 DigitalOcean**（推荐，开发者刚需，新客首年消费 10% 持续分润，支持国内银行卡直接电汇收款）
-- **Amazon Associates（亚马逊海外联盟）**（推荐 Mac Mini / RTX 显卡本地跑大模型硬件返佣）
+### 第 2 步：1 分钟微信/支付宝扫码拿国内人民币返佣链接（推荐首选）
+无需海外信用卡或复杂英文税表，直接在国内两大云官方平台扫码加入，佣金**直接人民币提现到你的国内银行卡或支付宝**：
+
+1. **腾讯云推广者（推荐，最高 35%+ 现金返佣，个人实名即可提现国内银行卡）**
+   - 官方入口：<https://cloud.tencent.com/act/cps>
+   - 操作：微信扫码登录 → 点击「立即加入推广者」→ 复制你的专属推广链接（形如 `https://curl.qcloud.com/xxxx`）。
+2. **阿里云云大使（推荐，新客服务器/AI算力最高 30%+ 现金返佣，直接提现支付宝）**
+   - 官方入口：<https://www.aliyun.com/benefit/ambassador>
+   - 操作：支付宝扫码登录 → 加入云大使 → 复制你的专属推广链接（带 `userCode=xxxx`）。
+3. **（可选）京东联盟（京东硬件返佣）**
+   - 官方入口：<https://union.jd.com/>（搜索 `Mac mini M4` 生成推广短链）。
+
+拿到上面任意 1~2 条**公开推广链接**后，直接发到聊天框里给我，我会自动帮你写入 [`config/monetization.json`](./config/monetization.json) 的 `affiliates_zh` 并一键同步到全站 625 个中文获客页！
+
+*(海外美元扩展可选：后续若想额外赚美金，也可随时注册 Hostinger Affiliate / DigitalOcean / Amazon Associates 替换 `affiliates` 字段)*
 
 ### 第 3 步：（后续流量起量后）开启 Google AdSense 自动躺赚广告费
 1. 去 [Google AdSense](https://www.google.com/adsense/) 提交你的线上网址申请（需要国内一类储蓄卡接收美金电汇，如招商银行等）。

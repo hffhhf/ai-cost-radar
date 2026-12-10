@@ -66,6 +66,10 @@ def audit_build(config: dict) -> tuple[bool, list[str], int]:
         DIST_DIR / "free-models" / "index.html",
         DIST_DIR / "privacy" / "index.html",
         DIST_DIR / "terms" / "index.html",
+        DIST_DIR / "zh" / "index.html",
+        DIST_DIR / "zh" / "free-models" / "index.html",
+        DIST_DIR / "zh" / "privacy" / "index.html",
+        DIST_DIR / "zh" / "terms" / "index.html",
         DIST_DIR / "sitemap.xml",
         DIST_DIR / "robots.txt",
         DIST_DIR / "assets" / "style.css",
@@ -95,12 +99,31 @@ def audit_build(config: dict) -> tuple[bool, list[str], int]:
 
 def check_monetization_readiness(config: dict) -> list[str]:
     notes: list[str] = []
+    affs_zh = config.get("affiliates_zh", {})
+    default_zh_urls = {
+        "https://cloud.tencent.com/act/cps",
+        "https://www.aliyun.com/benefit/ambassador",
+        "https://search.jd.com/Search?keyword=Mac%20mini%20M4%2024G",
+    }
+    unlinked_zh = [
+        v.get("name", k)
+        for k, v in affs_zh.items()
+        if v.get("enabled") and v.get("url") in default_zh_urls
+    ]
+    if unlinked_zh:
+        notes.append(
+            "国内人民币返佣链接待填入你的专属推广链接（腾讯云推广者 / 阿里云云大使扫码 1 分钟可拿）："
+            + "、".join(unlinked_zh)
+        )
+    elif affs_zh:
+        notes.append("国内人民币返佣推广位已全部绑定你的专属追踪链接")
+
     affs = config.get("affiliates", {})
-    default_urls = [
+    default_urls = {
         "https://www.hostinger.com/vps-hosting",
         "https://www.digitalocean.com/products/gpu-droplets",
         "https://www.amazon.com/s?k=mac+mini+m4+pro+24gb",
-    ]
+    }
     unlinked = [
         v.get("name", k)
         for k, v in affs.items()
@@ -108,11 +131,11 @@ def check_monetization_readiness(config: dict) -> list[str]:
     ]
     if unlinked:
         notes.append(
-            "联盟推广链接当前为官方默认落地页（可随时在 config/monetization.json 替换为你的专属返佣链接）："
+            "海外美元联盟链接当前为官方默认页（后续可按需替换）："
             + "、".join(unlinked)
         )
     else:
-        notes.append("所有启用的联盟推广位均已配置专属追踪链接")
+        notes.append("海外美元联盟推广位均已配置专属追踪链接")
 
     if not config.get("adsense_client_id"):
         notes.append("Google AdSense 尚未填写 Publisher ID（前期靠联盟高佣金变现，流量起量后填入自动开启全站广告与 ads.txt）")
