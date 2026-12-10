@@ -118,6 +118,21 @@ def check_monetization_readiness(config: dict) -> list[str]:
     return notes
 
 
+def sync_from_remote_before_build() -> None:
+    if os.environ.get("GITHUB_ACTIONS") == "true" or not (ROOT / ".git").exists():
+        return
+    remotes = subprocess.run(
+        ["git", "remote"], cwd=ROOT, capture_output=True, text=True, check=False
+    ).stdout.strip()
+    if remotes:
+        subprocess.run(
+            ["git", "pull", "--rebase", "--autostash", "-X", "theirs", "origin", "main"],
+            cwd=ROOT,
+            capture_output=True,
+            check=False,
+        )
+
+
 def try_git_auto_push() -> str:
     git_dir = ROOT / ".git"
     if not git_dir.exists():
@@ -136,17 +151,25 @@ def try_git_auto_push() -> str:
                 cwd=ROOT,
                 check=False,
             )
+        push = subprocess.run(["git", "push"], cwd=ROOT, capture_output=True, text=True, check=False)
+        if push.returncode != 0:
+            subprocess.run(
+                ["git", "pull", "--rebase", "--autostash", "-X", "ours", "origin", "main"],
+                cwd=ROOT,
+                capture_output=True,
+                check=False,
+            )
             push = subprocess.run(["git", "push"], cwd=ROOT, capture_output=True, text=True, check=False)
-            if push.returncode == 0:
-                return "已自动提交最新价格快照并推送至远程 GitHub 仓库"
-            return f"本地已提交，远程推送待授权: {push.stderr.strip()[:120]}"
-        return "远程 GitHub 仓库已是最新状态，无需重复推送"
+        if push.returncode == 0:
+            return "已自动同步最新价格快照至远程 GitHub 仓库"
+        return f"本地已提交，远程推送异常: {push.stderr.strip()[:120]}"
     except Exception as exc:
         return f"Git 同步跳过: {exc}"
 
 
 def main() -> int:
     LOGS_DIR.mkdir(parents=True, exist_ok=True)
+    sync_from_remote_before_build()
     build_script = ROOT / "scripts" / "build_site.py"
     proc = subprocess.run(
         [sys.executable, str(build_script)],
