@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-10 14:24 UTC",
+  "updated_at": "2026-12-10 14:33 UTC",
   "added_models": [],
-  "price_changes": [],
+  "price_changes": [
+    {
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "old_in": 0.12,
+      "new_in": 0.116,
+      "old_out": 0.9,
+      "new_out": 0.869
+    }
+  ],
   "new_urls": [],
   "total_models": 465,
   "free_models": 14,

@@ -359,8 +359,10 @@ def render_layout(
     json_ld: list[dict] | None = None,
 ) -> str:
     site_name = config.get("site_name", "AI Cost Radar")
-    site_url = (os.environ.get("SITE_URL") or config.get("site_url", "https://ai-cost-radar.pages.dev")).rstrip("/")
+    site_url = (os.environ.get("SITE_URL") or config.get("site_url", "https://hffhhf.github.io/ai-cost-radar")).rstrip("/")
     canonical = f"{site_url}{canonical_path}"
+    depth = len([seg for seg in canonical_path.strip("/").split("/") if seg])
+    rel_prefix = "." if depth == 0 else "/".join([".."] * depth)
     ld_scripts = ""
     if json_ld:
         ld_scripts = "\n".join(
@@ -368,7 +370,7 @@ def render_layout(
             for obj in json_ld
         )
 
-    return f"""<!DOCTYPE html>
+    raw_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -426,6 +428,11 @@ def render_layout(
 </body>
 </html>
 """
+    return re.sub(
+        r'\b(href|src)="/(?!/)(.*?)"',
+        lambda m: f'{m.group(1)}="{rel_prefix}/{m.group(2)}"',
+        raw_html,
+    )
 
 
 def write_assets() -> None:
@@ -1183,6 +1190,7 @@ def write_seo_files(all_paths: list[str], config: dict) -> None:
     (DIST_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n", encoding="utf-8"
     )
+    (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     key = (config.get("indexnow_key") or "").strip()
     if key:
