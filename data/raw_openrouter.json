@@ -24721,9 +24721,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.000000132",
-      "completion": "0.000000528",
-      "input_cache_read": "0.000000033",
+      "prompt": "0.0000000825",
+      "completion": "0.00000033",
+      "input_cache_read": "0.000000020625",
       "overrides": [
         {
           "utc_start": 0,
@@ -30906,9 +30906,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000116",
+      "completion": "0.000000869",
+      "input_cache_read": "0.000000104"
     },
     "top_provider": {
       "context_length": 262144,
@@ -31826,8 +31826,8 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000075726",
-      "completion": "0.0000015781",
+      "prompt": "0.00000075557",
+      "completion": "0.0000015075",
       "input_cache_read": "0.00000021"
     },
     "top_provider": {
@@ -35652,9 +35652,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.000000085",
-      "completion": "0.000000125",
-      "input_cache_read": "0.0000000765"
+      "prompt": "0.000000083",
+      "completion": "0.000000122",
+      "input_cache_read": "0.000000075"
     },
     "top_provider": {
       "context_length": 262144,
