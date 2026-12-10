@@ -48,12 +48,12 @@
     },
     "aliyun_ai": {
       "enabled": true,
-      "badge": "官方长期主会场 · 首单大促",
-      "name": "腾讯云特惠产品合集（云服务器 / 数据库 / 存储）",
-      "headline": "企业级 RAG 向量库与高并发 AI 应用底座，享新客首单专属折扣",
-      "description": "覆盖腾讯云 CVM 算力实例、云数据库与 COS 对象存储核心产品长期特惠主会场，国内开发者与团队首选稳定云底座。",
-      "cta_text": "领取腾讯云全系产品首单优惠 →",
-      "url": "https://cloud.tencent.com/act/cps/redirect?redirect=2446&cps_key=eeb151ea7798c3db31bbceec86cdeec9&from=console"
+      "badge": "阿里云官方特惠 · 专属补贴",
+      "name": "阿里云云服务器与 AI 算力专场",
+      "headline": "企业级 ECS 算力与 RAG 向量数据库底座，享云大使专属新客折扣",
+      "description": "覆盖阿里云 ECS 云服务器、轻量应用服务器与通义千问/AI 应用部署底座，支付宝一键开通，新客享专属折扣补贴。",
+      "cta_text": "领取阿里云新客专属优惠 →",
+      "url": "https://www.aliyun.com/minisite/goods?userCode=5iuouy4w"
     },
     "jd_hardware": {
       "enabled": true,
