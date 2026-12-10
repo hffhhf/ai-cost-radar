@@ -40,29 +40,29 @@
     "tencent_cloud": {
       "enabled": true,
       "badge": "国内首选 · 微信/支付宝秒开",
-      "name": "腾讯云轻量服务器 & GPU 算力特惠",
-      "headline": "一键私有化部署 DeepSeek / Dify / OpenWebUI（新客特惠低至数十元/年）",
+      "name": "腾讯云轻量应用服务器 Lighthouse 专场",
+      "headline": "一键私有化部署 DeepSeek / Dify / OpenWebUI（轻量服务器新客特惠）",
       "description": "免折腾海外信用卡，国内极速低延迟。部署属于自己的 24 小时 AI 知识库、智能体与自动化工作流，直连任意低价大模型 API。",
-      "cta_text": "查看腾讯云 AI 服务器特惠 →",
-      "url": "https://cloud.tencent.com/act/cps"
+      "cta_text": "查看腾讯云轻量服务器特惠 →",
+      "url": "https://cloud.tencent.com/act/cps/redirect?redirect=5333&cps_key=eeb151ea7798c3db31bbceec86cdeec9&from=console"
     },
     "aliyun_ai": {
       "enabled": true,
-      "badge": "官方算力补贴 · 云大使推荐",
-      "name": "阿里云轻量应用服务器 & 百炼/GPU 云服务器",
-      "headline": "企业级 RAG 向量库与高并发 AI 应用底座，享新客专属折扣",
-      "description": "稳定承载高并发大模型后端、PostgreSQL 向量检索与按需 GPU 推理实例，国内开发者与独立团队首选云平台。",
-      "cta_text": "领取阿里云服务器官方优惠 →",
-      "url": "https://www.aliyun.com/benefit/ambassador"
+      "badge": "官方长期主会场 · 首单大促",
+      "name": "腾讯云特惠产品合集（云服务器 / 数据库 / 存储）",
+      "headline": "企业级 RAG 向量库与高并发 AI 应用底座，享新客首单专属折扣",
+      "description": "覆盖腾讯云 CVM 算力实例、云数据库与 COS 对象存储核心产品长期特惠主会场，国内开发者与团队首选稳定云底座。",
+      "cta_text": "领取腾讯云全系产品首单优惠 →",
+      "url": "https://cloud.tencent.com/act/cps/redirect?redirect=2446&cps_key=eeb151ea7798c3db31bbceec86cdeec9&from=console"
     },
     "jd_hardware": {
       "enabled": true,
-      "badge": "一次投入 · 0 元 Token 账单",
-      "name": "本地跑大模型高显存硬件（Mac mini M4 / RTX 显卡）",
-      "headline": "本地部署开源量化大模型：断网可用、隐私不出本机、0 Token 费用",
-      "description": "24GB+ 统一内存 Mac mini M4 或大显存 RTX 显卡，在高频推理场景下几个月即可省回全部云端 API 调用开销。",
-      "cta_text": "查看本地 AI 硬件配置与参考价 →",
-      "url": "https://search.jd.com/Search?keyword=Mac%20mini%20M4%2024G"
+      "badge": "免买万元显卡 · 弹性云端算力",
+      "name": "腾讯云私有化开源大模型算力方案",
+      "headline": "免砸上万元买高显存硬件：云端按需部署开源大模型，0 硬件折旧风险",
+      "description": "无需一次性投入数万元购置 24GB+ 显存设备，按需选用腾讯云高性价比云服务器与算力专场特惠，数据私有可控、开箱即用。",
+      "cta_text": "查看腾讯云算力与服务器特惠 →",
+      "url": "https://cloud.tencent.com/act/cps/redirect?redirect=2446&cps_key=eeb151ea7798c3db31bbceec86cdeec9&from=console"
     }
   }
 }
