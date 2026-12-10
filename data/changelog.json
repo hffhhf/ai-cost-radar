@@ -1,14 +1,22 @@
 {
-  "updated_at": "2026-12-10 14:33 UTC",
+  "updated_at": "2026-12-10 14:39 UTC",
   "added_models": [],
   "price_changes": [
     {
-      "slug": "qwen-qwen3-6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "old_in": 0.12,
-      "new_in": 0.116,
-      "old_out": 0.9,
-      "new_out": 0.869
+      "slug": "deepseek-deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "old_in": 0.79782,
+      "new_in": 0.78768,
+      "old_out": 1.5569,
+      "new_out": 1.5569
+    },
+    {
+      "slug": "qwen-qwen3-5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "old_in": 0.085,
+      "new_in": 0.083,
+      "old_out": 0.125,
+      "new_out": 0.122
     }
   ],
   "new_urls": [],
