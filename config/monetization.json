@@ -1,0 +1,39 @@
+{
+  "site_name": "AI Cost Radar",
+  "site_tagline": "Live LLM API Pricing, Token Cost & Self-Host Break-Even Calculator",
+  "site_url": "https://ai-cost-radar.pages.dev",
+  "contact_email": "hello@ai-cost-radar.pages.dev",
+  "indexnow_key": "a9c4e7f2b81d4059a3e21b7c6d90f412",
+  "adsense_client_id": "",
+  "adsense_slot_top": "",
+  "adsense_slot_bottom": "",
+  "affiliates": {
+    "ai_vps": {
+      "enabled": true,
+      "badge": "Best for 24/7 AI Agents",
+      "name": "Hostinger KVM AI VPS",
+      "headline": "Deploy OpenWebUI, n8n & AI Bots 24/7 from $4.99/mo",
+      "description": "Stop paying per-seat SaaS markups. Host your own private AI chat UI & workflow automation server in 1 click and connect any low-cost API.",
+      "cta_text": "Check VPS Deals →",
+      "url": "https://www.hostinger.com/vps-hosting"
+    },
+    "developer_cloud": {
+      "enabled": true,
+      "badge": "Free Cloud Credits",
+      "name": "DigitalOcean Cloud & GPU Droplets",
+      "headline": "Scale AI Backends & RAG Databases with Predictable Billing",
+      "description": "Production-ready cloud VMs, managed Postgres/pgvector, and on-demand GPU droplets trusted by indie startups.",
+      "cta_text": "Explore Cloud Plans →",
+      "url": "https://www.digitalocean.com/products/gpu-droplets"
+    },
+    "local_hardware": {
+      "enabled": true,
+      "badge": "Zero Monthly API Fees",
+      "name": "Local LLM Hardware (Unified Memory & RTX GPUs)",
+      "headline": "Run Quantized Open-Weight Models Locally at $0/Token",
+      "description": "High-bandwidth unified memory Macs and 24GB+ VRAM GPUs pay for themselves fast when running high-volume inference.",
+      "cta_text": "Compare Local AI Hardware →",
+      "url": "https://www.amazon.com/s?k=mac+mini+m4+pro+24gb"
+    }
+  }
+}
