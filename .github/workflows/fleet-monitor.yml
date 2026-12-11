@@ -1,0 +1,35 @@
+name: Cloud Fleet Monitor
+
+on:
+  schedule:
+    # Runs daily at 04:00 UTC (12:00 Asia/Shanghai) after all per-repo maintenance jobs
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  fleet-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check all 6 live GitHub Pages sites
+        run: python3 scripts/fleet_monitor.py
+
+      - name: Open alert issue on fleet failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "[Fleet Monitor Alert] One or more sites failed health check" \
+            --body "Automated cloud fleet monitor detected a failure on $(date -u '+%Y-%m-%d %H:%M UTC'). Inspect run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
