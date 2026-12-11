@@ -1,72 +1,7 @@
 {
-  "updated_at": "2026-12-11 14:02 UTC",
+  "updated_at": "2026-12-11 14:03 UTC",
   "added_models": [],
-  "price_changes": [
-    {
-      "slug": "deepseek-deepseek-v4-1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "old_in": 0.0498,
-      "new_in": 0.12,
-      "old_out": 0.1992,
-      "new_out": 0.48
-    },
-    {
-      "slug": "nvidia-nemotron-3-5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "old_in": 0.05,
-      "new_in": 0.025,
-      "old_out": 0.16,
-      "new_out": 0.1
-    },
-    {
-      "slug": "qwen-qwen3-6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "old_in": 0.12,
-      "new_in": 0.113,
-      "old_out": 0.9,
-      "new_out": 0.85
-    },
-    {
-      "slug": "deepseek-deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "old_in": 0.49193,
-      "new_in": 0.73529,
-      "old_out": 1.5016,
-      "new_out": 1.5087
-    },
-    {
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "old_in": 0.032878,
-      "new_in": 0.09,
-      "old_out": 0.120553,
-      "new_out": 0.27
-    },
-    {
-      "slug": "google-gemma-4-26b-a4b-it-tee",
-      "name": "Google: Gemma 4 26B A4B  (TEE)",
-      "old_in": 0.0433,
-      "new_in": 0.032,
-      "old_out": 0.159,
-      "new_out": 0.117
-    },
-    {
-      "slug": "moonshotai-kimi-pro-latest",
-      "name": "MoonshotAI: Kimi Pro Latest",
-      "old_in": 0.253,
-      "new_in": 0.2403,
-      "old_out": 8.1,
-      "new_out": 8.1523
-    },
-    {
-      "slug": "deepseek-deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "old_in": 0.1386,
-      "new_in": 0.54912,
-      "old_out": 0.4158,
-      "new_out": 1.64736
-    }
-  ],
+  "price_changes": [],
   "new_urls": [],
   "total_models": 455,
   "free_models": 14,
