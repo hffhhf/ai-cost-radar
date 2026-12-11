@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT-5 API Pricing &amp; Token Cost Calculator (OpenAI)</title>
+  <meta name="description" content="Calculate exact monthly API costs for OpenAI: GPT-5: $1.25/1M input tokens, $10.00/1M output tokens, 391K context window. Updated daily.">
+  <link rel="canonical" href="https://hffhhf.github.io/ai-cost-radar/model/openai-gpt-5/">
+  <link rel="alternate" hreflang="en" href="https://hffhhf.github.io/ai-cost-radar/model/openai-gpt-5/">
+  <link rel="alternate" hreflang="zh-CN" href="https://hffhhf.github.io/ai-cost-radar/zh/model/openai-gpt-5/">
+  <link rel="alternate" hreflang="x-default" href="https://hffhhf.github.io/ai-cost-radar/model/openai-gpt-5/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GPT-5 API Pricing &amp; Token Cost Calculator (OpenAI)">
+  <meta property="og:description" content="Calculate exact monthly API costs for OpenAI: GPT-5: $1.25/1M input tokens, $10.00/1M output tokens, 391K context window. Updated daily.">
+  <meta property="og:url" content="https://hffhhf.github.io/ai-cost-radar/model/openai-gpt-5/">
+  <meta property="og:site_name" content="AI Cost Radar">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="stylesheet" href="../../assets/style.css">
+  
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GPT-5 API Cost Calculator", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Calculate exact monthly API costs for OpenAI: GPT-5: $1.25/1M input tokens, $10.00/1M output tokens, 391K context window. Updated daily."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does OpenAI: GPT-5 cost per 1 million tokens?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI: GPT-5 costs $1.25 per 1M input prompt tokens and $10.00 per 1M output completion tokens, with a 391K token context window."}}, {"@type": "Question", "name": "What is the monthly cost for 10,000 requests on GPT-5?", "acceptedAnswer": {"@type": "Answer", "text": "For a typical chatbot workload averaging 1,200 input tokens and 400 output tokens per turn, 10,000 requests on GPT-5 cost approximately $55.00."}}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../">
+        <span class="brand-dot"></span>
+        <strong>AI Cost Radar</strong>
+      </a>
+      <nav class="nav">
+        <a href="../../">All Models</a><a href="../../free-models/">Free LLM APIs</a><a href="../../#comparisons">1v1 Comparisons</a><a class="lang-switch" href="../../zh/model/openai-gpt-5/">中文版</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    
+        <section class="hero">
+          <span class="pill">OpenAI · 391K Context · Live Pricing</span>
+          <h1>GPT-5 API Pricing &amp; Monthly Cost Calculator</h1>
+          <p>GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy...</p>
+        </section>
+
+        <section class="section card" id="single-calc" data-in="1.25" data-out="10.0">
+          <div class="section-head">
+            <h2>Interactive Token Bill Estimator</h2>
+            <span class="muted">Input: <strong>$1.25/1M</strong> · Output: <strong>$10.00/1M</strong></span>
+          </div>
+          <div class="presets">
+            <button type="button" class="preset-btn" data-prefix="sc" data-reqs="500" data-in="1000" data-out="350">Indie SaaS Chatbot (500 req/day)</button>
+            <button type="button" class="preset-btn" data-prefix="sc" data-reqs="2500" data-in="4500" data-out="600">RAG Knowledge Base (2.5K req/day)</button>
+            <button type="button" class="preset-btn" data-prefix="sc" data-reqs="1000" data-in="12000" data-out="1500">AI Coding Agent (1K req/day)</button>
+          </div>
+          <div class="calc-grid">
+            <div class="field">
+              <label for="sc-reqs">Requests per Day</label>
+              <input id="sc-reqs" type="number" min="1" step="100" value="1000">
+            </div>
+            <div class="field">
+              <label for="sc-in">Avg Input Tokens / Request</label>
+              <input id="sc-in" type="number" min="1" step="100" value="1200">
+            </div>
+            <div class="field">
+              <label for="sc-out">Avg Output Tokens / Request</label>
+              <input id="sc-out" type="number" min="1" step="50" value="400">
+            </div>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi"><div class="kpi-label">Estimated Monthly Bill (30d)</div><div class="kpi-val green" id="sc-res-month">$0.00</div></div>
+            <div class="kpi"><div class="kpi-label">Daily API Spend</div><div class="kpi-val" id="sc-res-day">$0.00</div></div>
+            <div class="kpi"><div class="kpi-label">Cost per 1,000 Requests</div><div class="kpi-val" id="sc-res-1k">$0.00</div></div>
+            <div class="kpi"><div class="kpi-label">Max Context Window</div><div class="kpi-val">391K</div></div>
+          </div>
+        </section>
+
+        
+
+        
+    <section class="section aff-section">
+      <div class="section-head">
+        <h2>Cut Your Monthly AI Infrastructure Bill</h2>
+        <span class="disclosure-pill">Partner Recommendations · <a href="../../terms/#affiliate-disclosure">Disclosure</a></span>
+      </div>
+      <div class="aff-grid">
+        
+            <a class="aff-card" href="https://www.hostinger.com/vps-hosting" target="_blank" rel="sponsored noopener noreferrer">
+              <span class="aff-badge">Best for 24/7 AI Agents</span>
+              <h3>Deploy OpenWebUI, n8n &amp; AI Bots 24/7 from $4.99/mo</h3>
+              <p>Stop paying per-seat SaaS markups. Host your own private AI chat UI &amp; workflow automation server in 1 click and connect any low-cost API.</p>
+              <span class="aff-cta">Check VPS Deals →</span>
+            </a>
+            
+            <a class="aff-card" href="https://www.digitalocean.com/products/gpu-droplets" target="_blank" rel="sponsored noopener noreferrer">
+              <span class="aff-badge">Free Cloud Credits</span>
+              <h3>Scale AI Backends &amp; RAG Databases with Predictable Billing</h3>
+              <p>Production-ready cloud VMs, managed Postgres/pgvector, and on-demand GPU droplets trusted by indie startups.</p>
+              <span class="aff-cta">Explore Cloud Plans →</span>
+            </a>
+            
+            <a class="aff-card" href="https://www.amazon.com/s?k=mac+mini+m4+pro+24gb&amp;tag=aicostradar-20" target="_blank" rel="sponsored noopener noreferrer">
+              <span class="aff-badge">Zero Monthly API Fees</span>
+              <h3>Run Quantized Open-Weight Models Locally at $0/Token</h3>
+              <p>High-bandwidth unified memory Macs and 24GB+ VRAM GPUs pay for themselves fast when running high-volume inference.</p>
+              <span class="aff-cta">Compare Local AI Hardware →</span>
+            </a>
+            
+      </div>
+    </section>
+    
+
+        
+
+        <section class="section">
+          <div class="section-head">
+            <h2>Closest Alternatives to GPT-5</h2>
+            <a href="../../providers/openai/">More from OpenAI →</a>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Model</th><th>Context</th><th>Input / 1M</th><th>Output / 1M</th></tr></thead>
+              <tbody>
+            <tr>
+              <td><a href="../../model/google-gemini-nano-banana-3/"><strong>Nano Banana 3</strong></a><div class="muted">Google</div></td>
+              <td>128K</td>
+              <td>$1.50</td>
+              <td>$7.50</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/qwen-qwen4-35b-a3b/"><strong>Qwen4 35B A3B</strong></a><div class="muted">Qwen</div></td>
+              <td>1M</td>
+              <td>$0.024</td>
+              <td>$0.144</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/minimax-minimax-m4/"><strong>MiniMax M4</strong></a><div class="muted">MiniMax</div></td>
+              <td>1M</td>
+              <td>$0.8</td>
+              <td>$3.10</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/z-ai-glm-5-4/"><strong>GLM 5.4</strong></a><div class="muted">Zhipu GLM</div></td>
+              <td>1M</td>
+              <td>$1.40</td>
+              <td>$4.40</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/amazon-ergo-1-0/"><strong>Amazon Ergo</strong></a><div class="muted">Amazon Nova</div></td>
+              <td>1M</td>
+              <td>$1.00</td>
+              <td>$3.00</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/mistralai-pixtral-large-2502/"><strong>Pixtral Large 2502</strong></a><div class="muted">Mistral AI</div></td>
+              <td>125K</td>
+              <td>$2.00</td>
+              <td>$6.00</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/google-gemini-4-neon-batch/"><strong>Gemini 4 Neon (batch)</strong></a><div class="muted">Google</div></td>
+              <td>1M</td>
+              <td>$1.50</td>
+              <td>$7.50</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/google-gemini-4-neon/"><strong>Gemini 4 Neon</strong></a><div class="muted">Google</div></td>
+              <td>1M</td>
+              <td>$3.00</td>
+              <td>$15.00</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section card">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item"><h3>How much does OpenAI: GPT-5 cost per 1 million tokens?</h3><p>OpenAI: GPT-5 costs $1.25 per 1M input prompt tokens and $10.00 per 1M output completion tokens, with a 391K token context window.</p></div>
+          <div class="faq-item"><h3>What is the monthly cost for 10,000 requests on GPT-5?</h3><p>For a typical chatbot workload averaging 1,200 input tokens and 400 output tokens per turn, 10,000 requests on GPT-5 cost approximately $55.00.</p></div>
+        </section>
+        
+    
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI Cost Radar</strong> — Automated daily LLM API token pricing &amp; self-host VRAM break-even calculators.
+        <div class="muted">Last live data sync: 2026-12-11 18:05 UTC · Some links on this site are affiliate partner links that support free daily updates at no extra cost to you.</div>
+      </div>
+      <div class="footer-links">
+        <a href="../../">Calculator</a><a href="../../free-models/">Free APIs</a><a href="../../privacy/">Privacy Policy</a><a href="../../terms/">Terms &amp; Disclosure</a><a href="../../zh/model/openai-gpt-5/">中文版</a><a href="../../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/calculator.js" defer></script>
+</body>
+</html>

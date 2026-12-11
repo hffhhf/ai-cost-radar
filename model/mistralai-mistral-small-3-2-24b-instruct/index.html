@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mistral Small 3.2 24B API Pricing &amp; Token Cost Calculator (Mistral AI)</title>
+  <meta name="description" content="Calculate exact monthly API costs for Mistral: Mistral Small 3.2 24B: $0.075/1M input tokens, $0.2/1M output tokens, 128K context window. Updated daily.">
+  <link rel="canonical" href="https://hffhhf.github.io/ai-cost-radar/model/mistralai-mistral-small-3-2-24b-instruct/">
+  <link rel="alternate" hreflang="en" href="https://hffhhf.github.io/ai-cost-radar/model/mistralai-mistral-small-3-2-24b-instruct/">
+  <link rel="alternate" hreflang="zh-CN" href="https://hffhhf.github.io/ai-cost-radar/zh/model/mistralai-mistral-small-3-2-24b-instruct/">
+  <link rel="alternate" hreflang="x-default" href="https://hffhhf.github.io/ai-cost-radar/model/mistralai-mistral-small-3-2-24b-instruct/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mistral Small 3.2 24B API Pricing &amp; Token Cost Calculator (Mistral AI)">
+  <meta property="og:description" content="Calculate exact monthly API costs for Mistral: Mistral Small 3.2 24B: $0.075/1M input tokens, $0.2/1M output tokens, 128K context window. Updated daily.">
+  <meta property="og:url" content="https://hffhhf.github.io/ai-cost-radar/model/mistralai-mistral-small-3-2-24b-instruct/">
+  <meta property="og:site_name" content="AI Cost Radar">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="stylesheet" href="../../assets/style.css">
+  
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mistral Small 3.2 24B API Cost Calculator", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Calculate exact monthly API costs for Mistral: Mistral Small 3.2 24B: $0.075/1M input tokens, $0.2/1M output tokens, 128K context window. Updated daily."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does Mistral: Mistral Small 3.2 24B cost per 1 million tokens?", "acceptedAnswer": {"@type": "Answer", "text": "Mistral: Mistral Small 3.2 24B costs $0.075 per 1M input prompt tokens and $0.2 per 1M output completion tokens, with a 128K token context window."}}, {"@type": "Question", "name": "What is the monthly cost for 10,000 requests on Mistral Small 3.2 24B?", "acceptedAnswer": {"@type": "Answer", "text": "For a typical chatbot workload averaging 1,200 input tokens and 400 output tokens per turn, 10,000 requests on Mistral Small 3.2 24B cost approximately $1.70."}}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../">
+        <span class="brand-dot"></span>
+        <strong>AI Cost Radar</strong>
+      </a>
+      <nav class="nav">
+        <a href="../../">All Models</a><a href="../../free-models/">Free LLM APIs</a><a href="../../#comparisons">1v1 Comparisons</a><a class="lang-switch" href="../../zh/model/mistralai-mistral-small-3-2-24b-instruct/">中文版</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    
+        <section class="hero">
+          <span class="pill">Mistral AI · 128K Context · Live Pricing</span>
+          <h1>Mistral Small 3.2 24B API Pricing &amp; Monthly Cost Calculator</h1>
+          <p>Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...</p>
+        </section>
+
+        <section class="section card" id="single-calc" data-in="0.075" data-out="0.2">
+          <div class="section-head">
+            <h2>Interactive Token Bill Estimator</h2>
+            <span class="muted">Input: <strong>$0.075/1M</strong> · Output: <strong>$0.2/1M</strong></span>
+          </div>
+          <div class="presets">
+            <button type="button" class="preset-btn" data-prefix="sc" data-reqs="500" data-in="1000" data-out="350">Indie SaaS Chatbot (500 req/day)</button>
+            <button type="button" class="preset-btn" data-prefix="sc" data-reqs="2500" data-in="4500" data-out="600">RAG Knowledge Base (2.5K req/day)</button>
+            <button type="button" class="preset-btn" data-prefix="sc" data-reqs="1000" data-in="12000" data-out="1500">AI Coding Agent (1K req/day)</button>
+          </div>
+          <div class="calc-grid">
+            <div class="field">
+              <label for="sc-reqs">Requests per Day</label>
+              <input id="sc-reqs" type="number" min="1" step="100" value="1000">
+            </div>
+            <div class="field">
+              <label for="sc-in">Avg Input Tokens / Request</label>
+              <input id="sc-in" type="number" min="1" step="100" value="1200">
+            </div>
+            <div class="field">
+              <label for="sc-out">Avg Output Tokens / Request</label>
+              <input id="sc-out" type="number" min="1" step="50" value="400">
+            </div>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi"><div class="kpi-label">Estimated Monthly Bill (30d)</div><div class="kpi-val green" id="sc-res-month">$0.00</div></div>
+            <div class="kpi"><div class="kpi-label">Daily API Spend</div><div class="kpi-val" id="sc-res-day">$0.00</div></div>
+            <div class="kpi"><div class="kpi-label">Cost per 1,000 Requests</div><div class="kpi-val" id="sc-res-1k">$0.00</div></div>
+            <div class="kpi"><div class="kpi-label">Max Context Window</div><div class="kpi-val">128K</div></div>
+          </div>
+        </section>
+
+        
+            <section class="section card">
+              <h2>Can You Run Mistral Small 3.2 24B Locally? (VRAM Requirements)</h2>
+              <p class="muted">Estimated GPU / Unified Memory footprint for 24B parameters including KV-cache overhead:</p>
+              <div class="kpi-grid">
+                <div class="kpi"><div class="kpi-label">4-Bit Quantized (Q4_K_M)</div><div class="kpi-val green">~16.4 GB</div></div>
+                <div class="kpi"><div class="kpi-label">8-Bit Quantized (Q8_0)</div><div class="kpi-val">~28.9 GB</div></div>
+                <div class="kpi"><div class="kpi-label">Full Half-Precision (FP16)</div><div class="kpi-val">~54.1 GB</div></div>
+              </div>
+              <p style="margin-top:14px;margin-bottom:0;"><strong>Hardware Verdict:</strong> Fits on 48GB–64GB Mac Studio / MacBook Pro or dual 24GB GPUs / single A6000.</p>
+            </section>
+            
+
+        
+    <section class="section aff-section">
+      <div class="section-head">
+        <h2>Cut Your Monthly AI Infrastructure Bill</h2>
+        <span class="disclosure-pill">Partner Recommendations · <a href="../../terms/#affiliate-disclosure">Disclosure</a></span>
+      </div>
+      <div class="aff-grid">
+        
+            <a class="aff-card" href="https://www.amazon.com/s?k=mac+mini+m4+pro+24gb&amp;tag=aicostradar-20" target="_blank" rel="sponsored noopener noreferrer">
+              <span class="aff-badge">Zero Monthly API Fees</span>
+              <h3>Run Quantized Open-Weight Models Locally at $0/Token</h3>
+              <p>High-bandwidth unified memory Macs and 24GB+ VRAM GPUs pay for themselves fast when running high-volume inference.</p>
+              <span class="aff-cta">Compare Local AI Hardware →</span>
+            </a>
+            
+            <a class="aff-card" href="https://www.hostinger.com/vps-hosting" target="_blank" rel="sponsored noopener noreferrer">
+              <span class="aff-badge">Best for 24/7 AI Agents</span>
+              <h3>Deploy OpenWebUI, n8n &amp; AI Bots 24/7 from $4.99/mo</h3>
+              <p>Stop paying per-seat SaaS markups. Host your own private AI chat UI &amp; workflow automation server in 1 click and connect any low-cost API.</p>
+              <span class="aff-cta">Check VPS Deals →</span>
+            </a>
+            
+            <a class="aff-card" href="https://www.digitalocean.com/products/gpu-droplets" target="_blank" rel="sponsored noopener noreferrer">
+              <span class="aff-badge">Free Cloud Credits</span>
+              <h3>Scale AI Backends &amp; RAG Databases with Predictable Billing</h3>
+              <p>Production-ready cloud VMs, managed Postgres/pgvector, and on-demand GPU droplets trusted by indie startups.</p>
+              <span class="aff-cta">Explore Cloud Plans →</span>
+            </a>
+            
+      </div>
+    </section>
+    
+
+        
+
+        <section class="section">
+          <div class="section-head">
+            <h2>Closest Alternatives to Mistral Small 3.2 24B</h2>
+            <a href="../../providers/mistralai/">More from Mistral AI →</a>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Model</th><th>Context</th><th>Input / 1M</th><th>Output / 1M</th></tr></thead>
+              <tbody>
+            <tr>
+              <td><a href="../../model/qwen-qwen4-35b-a3b/"><strong>Qwen4 35B A3B</strong></a><div class="muted">Qwen</div></td>
+              <td>1M</td>
+              <td>$0.024</td>
+              <td>$0.144</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/meta-muse-ember/"><strong>Muse Ember</strong></a><div class="muted">Meta</div></td>
+              <td>1M</td>
+              <td>$0.1</td>
+              <td>$0.5</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/z-ai-glm-5-3-flashx-legal/"><strong>GLM 5.3 FlashX Legal</strong></a><div class="muted">Zhipu GLM</div></td>
+              <td>1M</td>
+              <td>$0.37</td>
+              <td>$1.25</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/minimax-minimax-m3-1-flash/"><strong>MiniMax M3.1 Flash</strong></a><div class="muted">MiniMax</div></td>
+              <td>1M</td>
+              <td>$0.075</td>
+              <td>$0.3</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/deepseek-deepseek-v4-1-flash-1017-batch/"><strong>DeepSeek V4.1 Flash 1017 (batch)</strong></a><div class="muted">DeepSeek</div></td>
+              <td>1M</td>
+              <td>$0.035</td>
+              <td>$0.149</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/deepseek-deepseek-v4-1-flash-1017/"><strong>DeepSeek V4.1 Flash 1017</strong></a><div class="muted">DeepSeek</div></td>
+              <td>1M</td>
+              <td>$0.045</td>
+              <td>$0.25</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/nvidia-nemotron-3-5-super-vl/"><strong>Nemotron 3.5 Super VL</strong></a><div class="muted">NVIDIA</div></td>
+              <td>1M</td>
+              <td>$0.15</td>
+              <td>$0.47</td>
+            </tr>
+            
+            <tr>
+              <td><a href="../../model/anthropic-claude-haiku-5-5-batch/"><strong>Claude Haiku 5.5 (batch)</strong></a><div class="muted">Anthropic</div></td>
+              <td>1M</td>
+              <td>$0.05</td>
+              <td>$0.25</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section card">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item"><h3>How much does Mistral: Mistral Small 3.2 24B cost per 1 million tokens?</h3><p>Mistral: Mistral Small 3.2 24B costs $0.075 per 1M input prompt tokens and $0.2 per 1M output completion tokens, with a 128K token context window.</p></div>
+          <div class="faq-item"><h3>What is the monthly cost for 10,000 requests on Mistral Small 3.2 24B?</h3><p>For a typical chatbot workload averaging 1,200 input tokens and 400 output tokens per turn, 10,000 requests on Mistral Small 3.2 24B cost approximately $1.70.</p></div>
+        </section>
+        
+    
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>AI Cost Radar</strong> — Automated daily LLM API token pricing &amp; self-host VRAM break-even calculators.
+        <div class="muted">Last live data sync: 2026-12-11 18:05 UTC · Some links on this site are affiliate partner links that support free daily updates at no extra cost to you.</div>
+      </div>
+      <div class="footer-links">
+        <a href="../../">Calculator</a><a href="../../free-models/">Free APIs</a><a href="../../privacy/">Privacy Policy</a><a href="../../terms/">Terms &amp; Disclosure</a><a href="../../zh/model/mistralai-mistral-small-3-2-24b-instruct/">中文版</a><a href="../../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/calculator.js" defer></script>
+</body>
+</html>
