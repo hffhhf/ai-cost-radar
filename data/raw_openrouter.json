@@ -3500,7 +3500,7 @@
     "name": "inclusionAI: Ling 3.2 Flash",
     "created": 1794591958,
     "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-    "context_length": 1048576,
+    "context_length": 262144,
     "architecture": {
       "modality": "text+image->text",
       "input_modalities": [
@@ -3528,7 +3528,6 @@
       "frequency_penalty",
       "include_reasoning",
       "logit_bias",
-      "logprobs",
       "max_tokens",
       "min_p",
       "presence_penalty",
@@ -3542,7 +3541,6 @@
       "tool_choice",
       "tools",
       "top_k",
-      "top_logprobs",
       "top_p"
     ],
     "default_parameters": {},
@@ -7084,9 +7082,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -14591,13 +14589,13 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000012",
+      "prompt": "0.00000005",
       "completion": "0.00000048",
-      "input_cache_read": "0.0000000024"
+      "input_cache_read": "0.000000018"
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "per_request_limits": null,
@@ -18084,13 +18082,13 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.00000196",
-      "input_cache_read": "0.000000059"
+      "prompt": "0.00000004",
+      "completion": "0.00000135",
+      "input_cache_read": "0.000000018"
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "per_request_limits": null,
@@ -18287,7 +18285,7 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.000000034",
+      "prompt": "0.00000006",
       "completion": "0.00000125",
       "input_cache_read": "0.00000001632"
     },
@@ -30804,9 +30802,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.000000113",
-      "completion": "0.00000085",
-      "input_cache_read": "0.000000102"
+      "prompt": "0.00000012",
+      "completion": "0.0000009",
+      "input_cache_read": "0.000000108"
     },
     "top_provider": {
       "context_length": 262144,
@@ -31724,9 +31722,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000073529",
-      "completion": "0.0000015087",
-      "input_cache_read": "0.00000021"
+      "prompt": "0.00000062375",
+      "completion": "0.0000015016",
+      "input_cache_read": "0.00000022"
     },
     "top_provider": {
       "context_length": 1048576,
@@ -52329,7 +52327,7 @@
     },
     "top_provider": {
       "context_length": null,
-      "max_completion_tokens": null,
+      "max_completion_tokens": 128000,
       "is_moderated": false
     },
     "per_request_limits": null,
@@ -52338,9 +52336,10 @@
       "include_reasoning",
       "logit_bias",
       "logprobs",
+      "max_completion_tokens",
       "max_tokens",
       "min_p",
-      "prediction",
+      "parallel_tool_calls",
       "presence_penalty",
       "reasoning",
       "reasoning_effort",
@@ -52348,15 +52347,15 @@
       "response_format",
       "seed",
       "stop",
+      "strict_tool_schemas",
       "structured_outputs",
       "temperature",
       "tool_choice",
       "tools",
-      "top_a",
       "top_k",
       "top_logprobs",
       "top_p",
-      "web_search_options"
+      "verbosity"
     ],
     "default_parameters": {},
     "supported_voices": null,
