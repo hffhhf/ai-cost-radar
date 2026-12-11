@@ -1,125 +1,77 @@
 {
-  "updated_at": "2026-12-11 02:55 UTC",
+  "updated_at": "2026-12-11 14:02 UTC",
   "added_models": [],
   "price_changes": [
     {
-      "slug": "minimax-minimax-m3-1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "old_in": 0.075,
-      "new_in": 0.15,
-      "old_out": 0.3,
-      "new_out": 0.6
-    },
-    {
       "slug": "deepseek-deepseek-v4-1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "old_in": 0.12,
-      "new_in": 0.0498,
-      "old_out": 0.48,
-      "new_out": 0.1992
+      "old_in": 0.0498,
+      "new_in": 0.12,
+      "old_out": 0.1992,
+      "new_out": 0.48
     },
     {
       "slug": "nvidia-nemotron-3-5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "old_in": 0.025,
-      "new_in": 0.05,
-      "old_out": 0.1,
-      "new_out": 0.16
+      "old_in": 0.05,
+      "new_in": 0.025,
+      "old_out": 0.16,
+      "new_out": 0.1
     },
     {
       "slug": "qwen-qwen3-6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
-      "old_in": 0.116,
-      "new_in": 0.12,
-      "old_out": 0.869,
-      "new_out": 0.9
+      "old_in": 0.12,
+      "new_in": 0.113,
+      "old_out": 0.9,
+      "new_out": 0.85
     },
     {
       "slug": "deepseek-deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "old_in": 0.75557,
-      "new_in": 0.49193,
-      "old_out": 1.5075,
-      "new_out": 1.5016
+      "old_in": 0.49193,
+      "new_in": 0.73529,
+      "old_out": 1.5016,
+      "new_out": 1.5087
     },
     {
       "slug": "google-gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B",
-      "old_in": 0.09,
-      "new_in": 0.032878,
-      "old_out": 0.27,
-      "new_out": 0.120553
-    },
-    {
-      "slug": "qwen-qwen3-5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "old_in": 0.083,
-      "new_in": 0.085,
-      "old_out": 0.122,
-      "new_out": 0.125
-    },
-    {
-      "slug": "qwen-qwen3-5-397b-a17b",
-      "name": "Qwen: Qwen3.5 397B A17B",
-      "old_in": 0.5,
-      "new_in": 0.45,
-      "old_out": 3.6,
-      "new_out": 3.0
-    },
-    {
-      "slug": "qwen-qwen3-next-80b-a3b-instruct",
-      "name": "Qwen: Qwen3 Next 80B A3B Instruct",
-      "old_in": 0.1,
+      "old_in": 0.032878,
       "new_in": 0.09,
-      "old_out": 1.1,
-      "new_out": 1.1
+      "old_out": 0.120553,
+      "new_out": 0.27
+    },
+    {
+      "slug": "google-gemma-4-26b-a4b-it-tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "old_in": 0.0433,
+      "new_in": 0.032,
+      "old_out": 0.159,
+      "new_out": 0.117
     },
     {
       "slug": "moonshotai-kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
-      "old_in": 0.2403,
-      "new_in": 0.253,
-      "old_out": 8.1523,
-      "new_out": 8.1
+      "old_in": 0.253,
+      "new_in": 0.2403,
+      "old_out": 8.1,
+      "new_out": 8.1523
     },
     {
-      "slug": "tencent-hy4",
-      "name": "Tencent: Hy4",
-      "old_in": 0.834,
-      "new_in": 0.417,
-      "old_out": 2.501,
-      "new_out": 1.2505
-    },
-    {
-      "slug": "deepseek-deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "old_in": 0.02,
-      "new_in": 0.026,
-      "old_out": 0.2,
-      "new_out": 0.26
-    },
-    {
-      "slug": "tencent-hy3",
-      "name": "Tencent: Hy3",
-      "old_in": 0.0825,
-      "new_in": 0.132,
-      "old_out": 0.33,
-      "new_out": 0.528
-    },
-    {
-      "slug": "moonshotai-kimi-latest",
-      "name": "MoonshotAI: Kimi Latest",
-      "old_in": 0.1453,
-      "new_in": 0.192,
-      "old_out": 12.2894,
-      "new_out": 15.9
+      "slug": "deepseek-deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "old_in": 0.1386,
+      "new_in": 0.54912,
+      "old_out": 0.4158,
+      "new_out": 1.64736
     }
   ],
   "new_urls": [],
-  "total_models": 465,
+  "total_models": 455,
   "free_models": 14,
-  "model_pages": 930,
+  "model_pages": 910,
   "compare_pages": 240,
   "hub_pages": 92,
-  "total_pages": 1250
+  "total_pages": 1230
 }
