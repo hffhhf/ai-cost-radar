@@ -1,5 +1,167 @@
 [
   {
+    "id": "juice/juice-1",
+    "canonical_slug": "juice/juice-1-20261215",
+    "hugging_face_id": null,
+    "is_open_weight": false,
+    "name": "MagicPath: Juice 1",
+    "created": 1797368414,
+    "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+    "context_length": 32000,
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "pricing": {
+      "prompt": "0.000004",
+      "completion": "0.000022"
+    },
+    "top_provider": {
+      "context_length": 32000,
+      "max_completion_tokens": 28800,
+      "is_moderated": false
+    },
+    "per_request_limits": null,
+    "supported_parameters": [],
+    "default_parameters": {},
+    "supported_voices": null,
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "links": {
+      "details": "/api/v1/models/juice/juice-1-20261215/endpoints"
+    },
+    "endpoints": [
+      "/api/v1/chat/completions",
+      "/api/v1/completions",
+      "/api/v1/messages",
+      "/api/v1/responses"
+    ]
+  },
+  {
+    "id": "qwen/qwen3.8-flash-next",
+    "canonical_slug": "qwen/qwen3.8-flash-next-20260826",
+    "hugging_face_id": "Qwen/Qwen3.8-Flash-Next",
+    "is_open_weight": true,
+    "name": "Qwen: Qwen3.8 Flash Next",
+    "created": 1797366751,
+    "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
+    "context_length": 262144,
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Qwen",
+      "instruct_type": null
+    },
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000005",
+      "input_cache_read": "0.00000003"
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 32768,
+      "is_moderated": false
+    },
+    "per_request_limits": null,
+    "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "max_tokens",
+      "min_p",
+      "presence_penalty",
+      "reasoning",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "structured_outputs",
+      "temperature",
+      "top_k",
+      "top_p"
+    ],
+    "default_parameters": {},
+    "supported_voices": null,
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.8-flash-next-20260826/endpoints"
+    },
+    "endpoints": [
+      "/api/v1/chat/completions",
+      "/api/v1/completions",
+      "/api/v1/messages",
+      "/api/v1/responses"
+    ],
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supports_max_tokens": true
+    }
+  },
+  {
+    "id": "scaledown/toolcall-fast:free",
+    "canonical_slug": "scaledown/toolcall-fast-20261215",
+    "hugging_face_id": null,
+    "is_open_weight": false,
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "created": 1797356898,
+    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+    "context_length": 100000,
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "top_provider": {
+      "context_length": 100000,
+      "max_completion_tokens": 90000,
+      "is_moderated": false
+    },
+    "per_request_limits": null,
+    "supported_parameters": [
+      "tool_choice",
+      "tools"
+    ],
+    "default_parameters": {},
+    "supported_voices": null,
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "links": {
+      "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
+    },
+    "endpoints": [
+      "/api/v1/chat/completions",
+      "/api/v1/completions",
+      "/api/v1/messages",
+      "/api/v1/responses"
+    ]
+  },
+  {
     "id": "deepseek/deepseek-v4.1-flash-1214",
     "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
     "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -7808,9 +7970,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -17341,14 +17503,14 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.000000042",
-      "completion": "0.000000184",
-      "input_cache_read": "0.000000041"
+      "prompt": "0.000000074",
+      "completion": "0.00000024",
+      "input_cache_read": "0.00000002"
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "is_moderated": false
+      "max_completion_tokens": 131072,
+      "is_moderated": true
     },
     "per_request_limits": null,
     "supported_parameters": [
@@ -17490,8 +17652,8 @@
   {
     "id": "qwen/qwen3.8-flash",
     "canonical_slug": "qwen/qwen3.8-flash-20260826",
-    "hugging_face_id": "Qwen/Qwen3.8-Flash-Next",
-    "is_open_weight": true,
+    "hugging_face_id": null,
+    "is_open_weight": false,
     "name": "Qwen: Qwen3.8 Flash",
     "created": 1787773060,
     "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
@@ -17601,14 +17763,14 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.000000042",
-      "completion": "0.000000184",
-      "input_cache_read": "0.000000041"
+      "prompt": "0.000000074",
+      "completion": "0.00000024",
+      "input_cache_read": "0.00000002"
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "is_moderated": false
+      "max_completion_tokens": 131072,
+      "is_moderated": true
     },
     "per_request_limits": null,
     "supported_parameters": [
@@ -31869,9 +32031,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000111",
+      "completion": "0.000000835",
+      "input_cache_read": "0.0000001"
     },
     "top_provider": {
       "context_length": 262144,
@@ -32788,9 +32950,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.000000888188",
-      "completion": "0.0000015075",
-      "input_cache_read": "0.0000002"
+      "prompt": "0.00000069304",
+      "completion": "0.0000015369",
+      "input_cache_read": "0.00000021"
     },
     "top_provider": {
       "context_length": 1048576,
@@ -33677,9 +33839,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.0000014",
-      "completion": "0.0000044",
-      "input_cache_read": "0.00000026"
+      "prompt": "0.0000009394",
+      "completion": "0.0000029524",
+      "input_cache_read": "0.00000017446"
     },
     "top_provider": {
       "context_length": 202752,
@@ -34189,9 +34351,9 @@
       "instruct_type": null
     },
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.00000027",
-      "input_cache_read": "0.000000045"
+      "prompt": "0.0000000765",
+      "completion": "0.0000002295",
+      "input_cache_read": "0.00000003825"
     },
     "top_provider": {
       "context_length": 262144,
@@ -45058,11 +45220,7 @@
       "temperature",
       "top_p"
     ],
-    "default_parameters": {
-      "temperature": null,
-      "top_p": null,
-      "frequency_penalty": null
-    },
+    "default_parameters": {},
     "supported_voices": null,
     "knowledge_cutoff": "2025-01-31",
     "expiration_date": "2027-03-15",
