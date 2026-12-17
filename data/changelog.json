@@ -1,127 +1,133 @@
 {
-  "updated_at": "2026-12-16 13:26 UTC",
-  "added_models": [
-    {
-      "slug": "google-lyria-4",
-      "name": "Google: Lyria 4",
-      "input_per_m": 0.0,
-      "output_per_m": 0.0
-    },
-    {
-      "slug": "meta-muse-ember-1-1",
-      "name": "Meta: Muse Ember 1.1",
-      "input_per_m": 0.07,
-      "output_per_m": 0.35
-    }
-  ],
+  "updated_at": "2026-12-17 08:22 UTC",
+  "added_models": [],
   "price_changes": [
     {
-      "slug": "minimax-minimax-m3-1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "old_in": 0.075,
-      "new_in": 0.15,
-      "old_out": 0.3,
-      "new_out": 0.6
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "old_in": 0.05,
+      "new_in": 0.05,
+      "old_out": 0.2,
+      "new_out": 0.15
     },
     {
-      "slug": "deepseek-deepseek-v4-1-flash-1017",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "old_in": 0.036,
-      "new_in": 0.045,
-      "old_out": 0.5,
-      "new_out": 0.25
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "old_in": 0.15,
+      "new_in": 0.034,
+      "old_out": 0.6,
+      "new_out": 0.46
+    },
+    {
+      "slug": "qwen-qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "old_in": 0.024,
+      "new_in": 0.02,
+      "old_out": 0.144,
+      "new_out": 0.15
+    },
+    {
+      "slug": "moonshotai-kimi-k3-1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "old_in": 0.21,
+      "new_in": 0.207,
+      "old_out": 8.1,
+      "new_out": 8.1
     },
     {
       "slug": "deepseek-deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "old_in": 0.55,
-      "new_in": 0.66,
-      "old_out": 2.0,
-      "new_out": 1.98
+      "old_in": 0.66,
+      "new_in": 1.32,
+      "old_out": 1.98,
+      "new_out": 3.96
     },
     {
-      "slug": "qwen-qwen3-6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "old_in": 0.111,
-      "new_in": 0.117,
-      "old_out": 0.835,
-      "new_out": 0.878
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "old_in": 0.5,
+      "new_in": 0.3,
+      "old_out": 2.2,
+      "new_out": 1.2
     },
     {
-      "slug": "deepseek-deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "old_in": 0.69304,
-      "new_in": 0.888188,
-      "old_out": 1.5369,
-      "new_out": 1.5082
+      "slug": "qwen-qwen3-5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "old_in": 0.085,
+      "new_in": 0.071,
+      "old_out": 0.125,
+      "new_out": 0.105
     },
     {
-      "slug": "z-ai-glm-5-1",
-      "name": "Z.ai: GLM 5.1",
-      "old_in": 0.9394,
-      "new_in": 1.4,
-      "old_out": 2.9524,
-      "new_out": 4.4
+      "slug": "qwen-qwen3-5-397b-a17b",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "old_in": 0.6,
+      "new_in": 0.45,
+      "old_out": 3.6,
+      "new_out": 3.0
     },
     {
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "old_in": 0.0765,
-      "new_in": 0.09,
-      "old_out": 0.2295,
-      "new_out": 0.27
+      "slug": "qwen-qwen3-vl-235b-a22b-instruct",
+      "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+      "old_in": 0.2,
+      "new_in": 0.21,
+      "old_out": 0.88,
+      "new_out": 1.9
     },
     {
-      "slug": "qwen-qwen3-5-35b-a3b",
-      "name": "Qwen: Qwen3.5-35B-A3B",
-      "old_in": 0.14,
-      "new_in": 0.065,
-      "old_out": 1.0,
-      "new_out": 0.75
+      "slug": "qwen-qwen3-next-80b-a3b-instruct",
+      "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+      "old_in": 0.09,
+      "new_in": 0.1,
+      "old_out": 1.1,
+      "new_out": 1.1
     },
     {
-      "slug": "deepseek-deepseek-chat",
-      "name": "DeepSeek: DeepSeek V3",
-      "old_in": 0.32,
-      "new_in": 0.2574,
-      "old_out": 0.89,
-      "new_out": 1.0287
+      "slug": "moonshotai-kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "old_in": 0.21,
+      "new_in": 0.207,
+      "old_out": 8.1,
+      "new_out": 8.1
     },
     {
-      "slug": "upstage-solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5",
-      "old_in": 0.01,
-      "new_in": 0.03,
-      "old_out": 0.04,
-      "new_out": 0.12
-    },
-    {
-      "slug": "thinkingmachines-inkling-2-small",
-      "name": "Thinking Machines: Inkling 2 Small",
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
       "old_in": 0.3,
-      "new_in": 0.15,
+      "new_in": 0.125,
       "old_out": 1.0,
-      "new_out": 0.5
+      "new_out": 0.4
+    },
+    {
+      "slug": "deepseek-deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "old_in": 0.15,
+      "new_in": 0.034,
+      "old_out": 0.6,
+      "new_out": 0.46
     },
     {
       "slug": "deepseek-deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
-      "old_in": 0.55,
-      "new_in": 0.66,
-      "old_out": 2.0,
-      "new_out": 1.98
+      "old_in": 0.66,
+      "new_in": 1.32,
+      "old_out": 1.98,
+      "new_out": 3.96
+    },
+    {
+      "slug": "juice-juice-1",
+      "name": "MagicPath: Juice 1",
+      "old_in": 4.0,
+      "new_in": 3.2,
+      "old_out": 22.0,
+      "new_out": 17.6
     }
   ],
-  "new_urls": [
-    "https://hffhhf.github.io/ai-cost-radar/model/google-lyria-4/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/google-lyria-4/",
-    "https://hffhhf.github.io/ai-cost-radar/model/meta-muse-ember-1-1/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/meta-muse-ember-1-1/"
-  ],
-  "total_models": 464,
+  "new_urls": [],
+  "total_models": 463,
   "free_models": 17,
-  "model_pages": 928,
+  "model_pages": 926,
   "compare_pages": 240,
   "hub_pages": 92,
-  "total_pages": 1248
+  "total_pages": 1246
 }
