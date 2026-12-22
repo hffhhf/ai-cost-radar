@@ -1,167 +1,159 @@
 {
-  "updated_at": "2026-12-21 08:49 UTC",
+  "updated_at": "2026-12-22 08:50 UTC",
   "added_models": [
     {
-      "slug": "thinkingmachines-inkling-2-small-tee",
-      "name": "Thinking Machines: Inkling 2 Small (TEE)",
-      "input_per_m": 0.3,
-      "output_per_m": 1.0
+      "slug": "openai-gpt-6-2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "input_per_m": 40.0,
+      "output_per_m": 200.0
+    },
+    {
+      "slug": "anthropic-claude-sonnet-5-6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "input_per_m": 2.0,
+      "output_per_m": 10.0
+    },
+    {
+      "slug": "anthropic-claude-opus-5-6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "input_per_m": 4.0,
+      "output_per_m": 20.0
+    },
+    {
+      "slug": "moonshotai-kimi-k3-1-pro-tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "input_per_m": 4.0,
+      "output_per_m": 20.0
+    },
+    {
+      "slug": "z-ai-glm-5-3-tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "input_per_m": 1.8,
+      "output_per_m": 5.75
+    },
+    {
+      "slug": "subquadratic-subq-savant-1-5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "input_per_m": 0.05,
+      "output_per_m": 0.25
+    },
+    {
+      "slug": "moonshotai-kimi-pro-latest-tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "input_per_m": 4.0,
+      "output_per_m": 20.0
+    },
+    {
+      "slug": "z-ai-glm-latest-tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "input_per_m": 1.8,
+      "output_per_m": 5.75
     }
   ],
   "price_changes": [
     {
       "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "old_in": 0.05,
+      "old_in": 0.045,
       "new_in": 0.045,
-      "old_out": 0.15,
-      "new_out": 0.191
+      "old_out": 0.191,
+      "new_out": 0.194
     },
     {
-      "slug": "amazon-ergo-1-0",
-      "name": "Amazon Ergo",
-      "old_in": 0.78,
-      "new_in": 1.0,
-      "old_out": 2.34,
-      "new_out": 3.0
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "old_in": 0.034,
+      "new_in": 0.034,
+      "old_out": 0.6,
+      "new_out": 0.46
     },
     {
-      "slug": "moonshotai-kimi-k3-1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "old_in": 0.207,
-      "new_in": 0.2298,
-      "old_out": 8.1,
-      "new_out": 8.991
+      "slug": "amazon-ergo-1-0-batch",
+      "name": "Amazon Ergo (batch)",
+      "old_in": 0.5,
+      "new_in": 0.475,
+      "old_out": 1.5,
+      "new_out": 1.437
     },
     {
-      "slug": "deepseek-deepseek-v4-1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "old_in": 0.05,
-      "new_in": 0.13,
-      "old_out": 0.48,
-      "new_out": 0.59
-    },
-    {
-      "slug": "z-ai-glm-5-3",
-      "name": "Z.ai: GLM 5.3",
-      "old_in": 0.0697,
-      "new_in": 0.0774,
-      "old_out": 1.4,
-      "new_out": 1.554
-    },
-    {
-      "slug": "deepseek-deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "old_in": 0.66,
-      "new_in": 1.32,
-      "old_out": 1.98,
-      "new_out": 3.96
-    },
-    {
-      "slug": "nvidia-nemotron-3-5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "old_in": 0.02,
-      "new_in": 0.025,
-      "old_out": 0.096,
-      "new_out": 0.1
-    },
-    {
-      "slug": "deepseek-deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "old_in": 0.881228,
-      "new_in": 0.888188,
-      "old_out": 1.5082,
-      "new_out": 1.5082
-    },
-    {
-      "slug": "z-ai-glm-5-1",
-      "name": "Z.ai: GLM 5.1",
-      "old_in": 0.94,
-      "new_in": 0.966,
-      "old_out": 2.95,
-      "new_out": 3.036
-    },
-    {
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "old_in": 0.05625,
-      "new_in": 0.075,
-      "old_out": 0.16875,
-      "new_out": 0.225
+      "slug": "z-ai-glm-5-3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "old_in": 0.042,
+      "new_in": 0.11,
+      "old_out": 0.184,
+      "new_out": 0.6
     },
     {
       "slug": "qwen-qwen3-5-9b",
       "name": "Qwen: Qwen3.5-9B",
-      "old_in": 0.043,
-      "new_in": 0.075,
-      "old_out": 0.063,
-      "new_out": 0.11
-    },
-    {
-      "slug": "qwen-qwen3-5-35b-a3b",
-      "name": "Qwen: Qwen3.5-35B-A3B",
-      "old_in": 0.15,
-      "new_in": 0.065,
-      "old_out": 1.0,
-      "new_out": 0.75
-    },
-    {
-      "slug": "qwen-qwen3-235b-a22b-2507",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "old_in": 0.09,
-      "new_in": 0.14,
-      "old_out": 0.55,
-      "new_out": 0.8
-    },
-    {
-      "slug": "google-gemma-3-27b-it",
-      "name": "Google: Gemma 3 27B",
-      "old_in": 0.08,
-      "new_in": 0.08,
-      "old_out": 0.45,
-      "new_out": 0.16
-    },
-    {
-      "slug": "qwen-qwen3-8-27b-tee",
-      "name": "Qwen: Qwen3.8 27B (TEE)",
       "old_in": 0.075,
+      "new_in": 0.085,
+      "old_out": 0.11,
+      "new_out": 0.125
+    },
+    {
+      "slug": "openai-gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "old_in": 0.037,
+      "new_in": 0.09,
+      "old_out": 0.17,
+      "new_out": 0.36
+    },
+    {
+      "slug": "google-gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "old_in": 0.05,
       "new_in": 0.04,
-      "old_out": 1.56,
-      "new_out": 1.25
+      "old_out": 0.1,
+      "new_out": 0.05
     },
     {
-      "slug": "z-ai-glm-5-1-tee",
-      "name": "Z.ai: GLM 5.1 (TEE)",
-      "old_in": 0.94,
-      "new_in": 1.25,
-      "old_out": 2.95,
-      "new_out": 4.0
+      "slug": "deepseek-deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "old_in": 0.034,
+      "new_in": 0.034,
+      "old_out": 0.6,
+      "new_out": 0.46
     },
     {
-      "slug": "moonshotai-kimi-pro-latest",
-      "name": "MoonshotAI: Kimi Pro Latest",
-      "old_in": 0.207,
-      "new_in": 0.2298,
-      "old_out": 8.1,
-      "new_out": 8.991
+      "slug": "z-ai-glm-flash-latest",
+      "name": "Z.ai: GLM Flash Latest",
+      "old_in": 0.042,
+      "new_in": 0.11,
+      "old_out": 0.184,
+      "new_out": 0.6
     },
     {
-      "slug": "deepseek-deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "old_in": 0.66,
-      "new_in": 1.32,
-      "old_out": 1.98,
-      "new_out": 3.96
+      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
+      "name": "Venice: Uncensored",
+      "old_in": 0.2,
+      "new_in": 0.1,
+      "old_out": 0.9,
+      "new_out": 0.45
     }
   ],
   "new_urls": [
-    "https://hffhhf.github.io/ai-cost-radar/model/thinkingmachines-inkling-2-small-tee/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/thinkingmachines-inkling-2-small-tee/"
+    "https://hffhhf.github.io/ai-cost-radar/model/openai-gpt-6-2-cyber/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/openai-gpt-6-2-cyber/",
+    "https://hffhhf.github.io/ai-cost-radar/model/anthropic-claude-sonnet-5-6/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/anthropic-claude-sonnet-5-6/",
+    "https://hffhhf.github.io/ai-cost-radar/model/anthropic-claude-opus-5-6/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/anthropic-claude-opus-5-6/",
+    "https://hffhhf.github.io/ai-cost-radar/model/moonshotai-kimi-k3-1-pro-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/moonshotai-kimi-k3-1-pro-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/z-ai-glm-5-3-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/z-ai-glm-5-3-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/subquadratic-subq-savant-1-5/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/subquadratic-subq-savant-1-5/",
+    "https://hffhhf.github.io/ai-cost-radar/model/moonshotai-kimi-pro-latest-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/moonshotai-kimi-pro-latest-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/z-ai-glm-latest-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/z-ai-glm-latest-tee/"
   ],
-  "total_models": 471,
+  "total_models": 479,
   "free_models": 18,
-  "model_pages": 942,
+  "model_pages": 958,
   "compare_pages": 240,
   "hub_pages": 94,
-  "total_pages": 1264
+  "total_pages": 1280
 }
