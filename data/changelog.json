@@ -1,28 +1,16 @@
 {
-  "updated_at": "2026-12-23 08:44 UTC",
+  "updated_at": "2026-12-24 08:47 UTC",
   "added_models": [
     {
-      "slug": "anthropic-claude-sonnet-5-6-batch",
-      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
-      "input_per_m": 1.0,
-      "output_per_m": 5.0
+      "slug": "tencent-hy4-1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "input_per_m": 0.035,
+      "output_per_m": 0.1405
     },
     {
-      "slug": "anthropic-claude-opus-5-6-batch",
-      "name": "Anthropic: Claude Opus 5.6 (batch)",
-      "input_per_m": 2.0,
-      "output_per_m": 10.0
-    },
-    {
-      "slug": "google-gemini-nano-banana-3-batch",
-      "name": "Google: Nano Banana 3 (batch)",
-      "input_per_m": 0.75,
-      "output_per_m": 3.75
-    },
-    {
-      "slug": "particle-ai-particle-1-free",
-      "name": "Particle AI: Particle-1 (free)",
-      "input_per_m": 0.0,
+      "slug": "scaledown-toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "input_per_m": 0.04,
       "output_per_m": 0.0
     }
   ],
@@ -30,114 +18,118 @@
     {
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "old_in": 0.034,
-      "new_in": 0.019,
-      "old_out": 0.46,
-      "new_out": 0.13
-    },
-    {
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "old_in": 0.045,
-      "new_in": 0.035,
-      "old_out": 0.194,
-      "new_out": 0.133
+      "old_in": 0.019,
+      "new_in": 0.02,
+      "old_out": 0.13,
+      "new_out": 0.1
     },
     {
       "slug": "amazon-ergo-1-0-batch",
       "name": "Amazon Ergo (batch)",
-      "old_in": 0.475,
-      "new_in": 0.448,
-      "old_out": 1.437,
-      "new_out": 1.357
+      "old_in": 0.448,
+      "new_in": 0.485,
+      "old_out": 1.357,
+      "new_out": 1.466
     },
     {
-      "slug": "moonshotai-kimi-k3-1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "old_in": 0.2298,
-      "new_in": 0.3,
-      "old_out": 8.991,
-      "new_out": 8.0
-    },
-    {
-      "slug": "z-ai-glm-5-3-flash",
-      "name": "Z.ai: GLM 5.3 Flash",
-      "old_in": 0.11,
-      "new_in": 0.075,
-      "old_out": 0.6,
-      "new_out": 0.25
-    },
-    {
-      "slug": "openai-gpt-5-6-sol",
-      "name": "OpenAI: GPT-5.6 Sol",
-      "old_in": 5.0,
-      "new_in": 5.5,
-      "old_out": 30.0,
-      "new_out": 33.0
+      "slug": "deepseek-deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "old_in": 0.888188,
+      "new_in": 0.89,
+      "old_out": 1.5082,
+      "new_out": 1.5016
     },
     {
       "slug": "qwen-qwen3-5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
-      "old_in": 0.065,
-      "new_in": 0.15,
-      "old_out": 0.75,
+      "old_in": 0.15,
+      "new_in": 0.14,
+      "old_out": 1.0,
       "new_out": 1.0
     },
     {
-      "slug": "qwen-qwen3-next-80b-a3b-instruct",
-      "name": "Qwen: Qwen3 Next 80B A3B Instruct",
-      "old_in": 0.1,
-      "new_in": 0.09,
-      "old_out": 1.1,
+      "slug": "google-gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "old_in": 0.04,
+      "new_in": 0.05,
+      "old_out": 0.05,
+      "new_out": 0.1
+    },
+    {
+      "slug": "meta-llama-llama-3-1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "old_in": 0.05,
+      "new_in": 0.02,
+      "old_out": 0.08,
+      "new_out": 0.04
+    },
+    {
+      "slug": "deepseek-deepseek-v4-1-flash-1214-tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "old_in": 0.55,
+      "new_in": 0.21,
+      "old_out": 1.4,
       "new_out": 1.1
     },
     {
-      "slug": "moonshotai-kimi-pro-latest",
-      "name": "MoonshotAI: Kimi Pro Latest",
-      "old_in": 0.2298,
-      "new_in": 0.3,
-      "old_out": 8.991,
-      "new_out": 8.0
+      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "old_in": 0.3,
+      "new_in": 0.21,
+      "old_out": 1.2,
+      "new_out": 1.1
     },
     {
       "slug": "thinkingmachines-inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
-      "old_in": 0.02475,
-      "new_in": 0.06,
-      "old_out": 0.099,
-      "new_out": 0.24
+      "old_in": 0.06,
+      "new_in": 0.02475,
+      "old_out": 0.24,
+      "new_out": 0.099
+    },
+    {
+      "slug": "tencent-hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "old_in": 0.07,
+      "new_in": 0.035,
+      "old_out": 0.281,
+      "new_out": 0.1405
     },
     {
       "slug": "deepseek-deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "old_in": 0.034,
-      "new_in": 0.019,
-      "old_out": 0.46,
-      "new_out": 0.13
+      "old_in": 0.019,
+      "new_in": 0.02,
+      "old_out": 0.13,
+      "new_out": 0.1
     },
     {
-      "slug": "z-ai-glm-flash-latest",
-      "name": "Z.ai: GLM Flash Latest",
-      "old_in": 0.11,
-      "new_in": 0.075,
-      "old_out": 0.6,
-      "new_out": 0.25
+      "slug": "juice-juice-1",
+      "name": "MagicPath: Juice 1",
+      "old_in": 3.2,
+      "new_in": 4.0,
+      "old_out": 17.6,
+      "new_out": 22.0
+    },
+    {
+      "slug": "deepseek-deepseek-flash-latest-tee",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "old_in": 0.55,
+      "new_in": 0.21,
+      "old_out": 1.4,
+      "new_out": 1.1
     }
   ],
   "new_urls": [
-    "https://hffhhf.github.io/ai-cost-radar/model/anthropic-claude-sonnet-5-6-batch/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/anthropic-claude-sonnet-5-6-batch/",
-    "https://hffhhf.github.io/ai-cost-radar/model/anthropic-claude-opus-5-6-batch/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/anthropic-claude-opus-5-6-batch/",
-    "https://hffhhf.github.io/ai-cost-radar/model/google-gemini-nano-banana-3-batch/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/google-gemini-nano-banana-3-batch/",
-    "https://hffhhf.github.io/ai-cost-radar/model/particle-ai-particle-1-free/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/particle-ai-particle-1-free/"
+    "https://hffhhf.github.io/ai-cost-radar/model/tencent-hy4-1-flash/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/tencent-hy4-1-flash/",
+    "https://hffhhf.github.io/ai-cost-radar/model/scaledown-toolcall-fast/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/scaledown-toolcall-fast/"
   ],
-  "total_models": 479,
+  "total_models": 481,
   "free_models": 18,
-  "model_pages": 958,
+  "model_pages": 962,
   "compare_pages": 240,
   "hub_pages": 96,
-  "total_pages": 1282
+  "total_pages": 1286
 }
