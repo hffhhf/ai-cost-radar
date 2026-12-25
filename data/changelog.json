@@ -1,135 +1,77 @@
 {
-  "updated_at": "2026-12-24 08:47 UTC",
-  "added_models": [
-    {
-      "slug": "tencent-hy4-1-flash",
-      "name": "Tencent: Hy4.1 flash",
-      "input_per_m": 0.035,
-      "output_per_m": 0.1405
-    },
-    {
-      "slug": "scaledown-toolcall-fast",
-      "name": "ScaleDown: Toolcall Fast",
-      "input_per_m": 0.04,
-      "output_per_m": 0.0
-    }
-  ],
+  "updated_at": "2026-12-25 08:57 UTC",
+  "added_models": [],
   "price_changes": [
+    {
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "old_in": 0.035,
+      "new_in": 0.027,
+      "old_out": 0.133,
+      "new_out": 0.159
+    },
     {
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "old_in": 0.019,
-      "new_in": 0.02,
-      "old_out": 0.13,
-      "new_out": 0.1
+      "old_in": 0.02,
+      "new_in": 0.013,
+      "old_out": 0.1,
+      "new_out": 0.21
     },
     {
-      "slug": "amazon-ergo-1-0-batch",
-      "name": "Amazon Ergo (batch)",
-      "old_in": 0.448,
-      "new_in": 0.485,
-      "old_out": 1.357,
-      "new_out": 1.466
+      "slug": "z-ai-glm-5-3",
+      "name": "Z.ai: GLM 5.3",
+      "old_in": 0.0774,
+      "new_in": 0.45,
+      "old_out": 1.554,
+      "new_out": 2.0
     },
     {
       "slug": "deepseek-deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "old_in": 0.888188,
+      "old_in": 0.89,
       "new_in": 0.89,
-      "old_out": 1.5082,
-      "new_out": 1.5016
+      "old_out": 1.5016,
+      "new_out": 1.5069
     },
     {
-      "slug": "qwen-qwen3-5-35b-a3b",
-      "name": "Qwen: Qwen3.5-35B-A3B",
-      "old_in": 0.15,
-      "new_in": 0.14,
-      "old_out": 1.0,
-      "new_out": 1.0
+      "slug": "google-gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "old_in": 0.2,
+      "new_in": 0.069,
+      "old_out": 0.4,
+      "new_out": 0.115
     },
     {
-      "slug": "google-gemma-3-4b-it",
-      "name": "Google: Gemma 3 4B",
-      "old_in": 0.04,
-      "new_in": 0.05,
-      "old_out": 0.05,
-      "new_out": 0.1
-    },
-    {
-      "slug": "meta-llama-llama-3-1-8b-instruct",
-      "name": "Meta: Llama 3.1 8B Instruct",
-      "old_in": 0.05,
-      "new_in": 0.02,
-      "old_out": 0.08,
-      "new_out": 0.04
-    },
-    {
-      "slug": "deepseek-deepseek-v4-1-flash-1214-tee",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-      "old_in": 0.55,
-      "new_in": 0.21,
-      "old_out": 1.4,
-      "new_out": 1.1
-    },
-    {
-      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-      "old_in": 0.3,
-      "new_in": 0.21,
-      "old_out": 1.2,
-      "new_out": 1.1
-    },
-    {
-      "slug": "thinkingmachines-inkling-2-mini",
-      "name": "Thinking Machines: Inkling 2 Mini",
-      "old_in": 0.06,
-      "new_in": 0.02475,
-      "old_out": 0.24,
-      "new_out": 0.099
-    },
-    {
-      "slug": "tencent-hy4-flash",
-      "name": "Tencent: Hy4 flash",
-      "old_in": 0.07,
-      "new_in": 0.035,
-      "old_out": 0.281,
-      "new_out": 0.1405
+      "slug": "moonshotai-kimi-k3-tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "old_in": 1.85,
+      "new_in": 2.3,
+      "old_out": 9.5,
+      "new_out": 12.0
     },
     {
       "slug": "deepseek-deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "old_in": 0.019,
-      "new_in": 0.02,
-      "old_out": 0.13,
-      "new_out": 0.1
+      "old_in": 0.02,
+      "new_in": 0.013,
+      "old_out": 0.1,
+      "new_out": 0.21
     },
     {
-      "slug": "juice-juice-1",
-      "name": "MagicPath: Juice 1",
-      "old_in": 3.2,
-      "new_in": 4.0,
-      "old_out": 17.6,
-      "new_out": 22.0
-    },
-    {
-      "slug": "deepseek-deepseek-flash-latest-tee",
-      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-      "old_in": 0.55,
-      "new_in": 0.21,
-      "old_out": 1.4,
-      "new_out": 1.1
+      "slug": "moonshotai-kimi-latest-tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "old_in": 1.85,
+      "new_in": 2.3,
+      "old_out": 9.5,
+      "new_out": 12.0
     }
   ],
-  "new_urls": [
-    "https://hffhhf.github.io/ai-cost-radar/model/tencent-hy4-1-flash/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/tencent-hy4-1-flash/",
-    "https://hffhhf.github.io/ai-cost-radar/model/scaledown-toolcall-fast/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/scaledown-toolcall-fast/"
-  ],
-  "total_models": 481,
+  "new_urls": [],
+  "total_models": 480,
   "free_models": 18,
-  "model_pages": 962,
+  "model_pages": 960,
   "compare_pages": 240,
   "hub_pages": 96,
-  "total_pages": 1286
+  "total_pages": 1284
 }
