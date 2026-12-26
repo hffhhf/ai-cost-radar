@@ -1,77 +1,95 @@
 {
-  "updated_at": "2026-12-25 08:57 UTC",
-  "added_models": [],
-  "price_changes": [
+  "updated_at": "2026-12-26 08:37 UTC",
+  "added_models": [
     {
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "old_in": 0.035,
-      "new_in": 0.027,
-      "old_out": 0.133,
-      "new_out": 0.159
+      "slug": "moonshotai-kimi-k3-2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "input_per_m": 0.3,
+      "output_per_m": 1.2
     },
+    {
+      "slug": "tencent-hy4-1-flash-tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "input_per_m": 0.15,
+      "output_per_m": 0.6
+    }
+  ],
+  "price_changes": [
     {
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "old_in": 0.02,
-      "new_in": 0.013,
-      "old_out": 0.1,
-      "new_out": 0.21
+      "old_in": 0.013,
+      "new_in": 0.02,
+      "old_out": 0.21,
+      "new_out": 0.1
     },
     {
-      "slug": "z-ai-glm-5-3",
-      "name": "Z.ai: GLM 5.3",
-      "old_in": 0.0774,
-      "new_in": 0.45,
-      "old_out": 1.554,
-      "new_out": 2.0
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "old_in": 0.027,
+      "new_in": 0.026,
+      "old_out": 0.159,
+      "new_out": 0.151
     },
     {
-      "slug": "deepseek-deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "old_in": 0.89,
-      "new_in": 0.89,
-      "old_out": 1.5016,
-      "new_out": 1.5069
+      "slug": "deepseek-deepseek-v4-1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "old_in": 0.098,
+      "new_in": 0.045,
+      "old_out": 0.294,
+      "new_out": 0.25
+    },
+    {
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "old_in": 0.13,
+      "new_in": 0.05,
+      "old_out": 0.59,
+      "new_out": 0.24
+    },
+    {
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "old_in": 0.075,
+      "new_in": 0.05625,
+      "old_out": 0.225,
+      "new_out": 0.16875
     },
     {
       "slug": "google-gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
-      "old_in": 0.2,
+      "old_in": 0.069,
       "new_in": 0.069,
-      "old_out": 0.4,
-      "new_out": 0.115
+      "old_out": 0.115,
+      "new_out": 0.116
     },
     {
-      "slug": "moonshotai-kimi-k3-tee",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "old_in": 1.85,
-      "new_in": 2.3,
-      "old_out": 9.5,
-      "new_out": 12.0
+      "slug": "qwen-qwen3-5-397b-a17b",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "old_in": 0.45,
+      "new_in": 0.5,
+      "old_out": 3.0,
+      "new_out": 3.6
     },
     {
       "slug": "deepseek-deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "old_in": 0.02,
-      "new_in": 0.013,
-      "old_out": 0.1,
-      "new_out": 0.21
-    },
-    {
-      "slug": "moonshotai-kimi-latest-tee",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "old_in": 1.85,
-      "new_in": 2.3,
-      "old_out": 9.5,
-      "new_out": 12.0
+      "old_in": 0.013,
+      "new_in": 0.02,
+      "old_out": 0.21,
+      "new_out": 0.1
     }
   ],
-  "new_urls": [],
-  "total_models": 480,
+  "new_urls": [
+    "https://hffhhf.github.io/ai-cost-radar/model/moonshotai-kimi-k3-2-flash/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/moonshotai-kimi-k3-2-flash/",
+    "https://hffhhf.github.io/ai-cost-radar/model/tencent-hy4-1-flash-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/tencent-hy4-1-flash-tee/"
+  ],
+  "total_models": 482,
   "free_models": 18,
-  "model_pages": 960,
+  "model_pages": 964,
   "compare_pages": 240,
   "hub_pages": 96,
-  "total_pages": 1284
+  "total_pages": 1288
 }
