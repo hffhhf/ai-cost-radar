@@ -1,95 +1,191 @@
 {
-  "updated_at": "2026-12-26 08:37 UTC",
+  "updated_at": "2026-12-27 08:45 UTC",
   "added_models": [
     {
-      "slug": "moonshotai-kimi-k3-2-flash",
-      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "slug": "meta-muse-glimmer-1-5-tee",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
       "input_per_m": 0.3,
       "output_per_m": 1.2
     },
     {
-      "slug": "tencent-hy4-1-flash-tee",
-      "name": "Tencent: Hy4.1 flash (TEE)",
-      "input_per_m": 0.15,
-      "output_per_m": 0.6
+      "slug": "qwen-qwen3-coder-next-tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "input_per_m": 0.11,
+      "output_per_m": 0.8
+    },
+    {
+      "slug": "deepseek-deepseek-v3-2-tee",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "input_per_m": 1.42,
+      "output_per_m": 4.7
+    },
+    {
+      "slug": "qwen-qwen3-vl-30b-a3b-instruct-tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "input_per_m": 0.17,
+      "output_per_m": 0.65
+    },
+    {
+      "slug": "openai-gpt-oss-120b-tee",
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "input_per_m": 0.12,
+      "output_per_m": 0.5
+    },
+    {
+      "slug": "qwen-qwen3-30b-a3b-instruct-2507-tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "input_per_m": 0.1,
+      "output_per_m": 0.32
+    },
+    {
+      "slug": "mistralai-mistral-nemo-tee",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "input_per_m": 0.03,
+      "output_per_m": 0.03
     }
   ],
   "price_changes": [
     {
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "old_in": 0.013,
-      "new_in": 0.02,
-      "old_out": 0.21,
-      "new_out": 0.1
+      "slug": "meta-muse-glimmer-1-5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "old_in": 0.3,
+      "new_in": 0.29,
+      "old_out": 1.2,
+      "new_out": 1.2
     },
     {
       "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "old_in": 0.027,
-      "new_in": 0.026,
-      "old_out": 0.159,
-      "new_out": 0.151
+      "old_in": 0.026,
+      "new_in": 0.02,
+      "old_out": 0.151,
+      "new_out": 0.119
     },
     {
       "slug": "deepseek-deepseek-v4-1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "old_in": 0.098,
-      "new_in": 0.045,
-      "old_out": 0.294,
-      "new_out": 0.25
+      "old_in": 0.045,
+      "new_in": 0.04,
+      "old_out": 0.25,
+      "new_out": 0.3
     },
     {
-      "slug": "deepseek-deepseek-v4-1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "old_in": 0.13,
-      "new_in": 0.05,
-      "old_out": 0.59,
-      "new_out": 0.24
+      "slug": "qwen-qwen3-8-27b",
+      "name": "Qwen: Qwen3.8 27B",
+      "old_in": 0.06,
+      "new_in": 0.04,
+      "old_out": 1.96,
+      "new_out": 2.3
     },
     {
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "old_in": 0.075,
-      "new_in": 0.05625,
-      "old_out": 0.225,
-      "new_out": 0.16875
+      "slug": "z-ai-glm-5-1",
+      "name": "Z.ai: GLM 5.1",
+      "old_in": 0.966,
+      "new_in": 1.95,
+      "old_out": 3.036,
+      "new_out": 6.2
     },
     {
       "slug": "google-gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "old_in": 0.069,
-      "new_in": 0.069,
-      "old_out": 0.115,
-      "new_out": 0.116
+      "new_in": 0.2,
+      "old_out": 0.116,
+      "new_out": 0.4
     },
     {
-      "slug": "qwen-qwen3-5-397b-a17b",
-      "name": "Qwen: Qwen3.5 397B A17B",
-      "old_in": 0.45,
-      "new_in": 0.5,
-      "old_out": 3.0,
-      "new_out": 3.6
+      "slug": "qwen-qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "old_in": 0.1,
+      "new_in": 0.09,
+      "old_out": 0.3,
+      "new_out": 0.3
     },
     {
-      "slug": "deepseek-deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "old_in": 0.013,
-      "new_in": 0.02,
-      "old_out": 0.21,
-      "new_out": 0.1
+      "slug": "google-gemma-3-27b-it",
+      "name": "Google: Gemma 3 27B",
+      "old_in": 0.08,
+      "new_in": 0.08,
+      "old_out": 0.16,
+      "new_out": 0.45
+    },
+    {
+      "slug": "amazon-ergo-1-0-tee",
+      "name": "Amazon Ergo (TEE)",
+      "old_in": 0.85,
+      "new_in": 1.6,
+      "old_out": 2.65,
+      "new_out": 5.05
+    },
+    {
+      "slug": "moonshotai-kimi-k3-1-pro-tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "old_in": 4.0,
+      "new_in": 2.7,
+      "old_out": 20.0,
+      "new_out": 13.5
+    },
+    {
+      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "old_in": 0.21,
+      "new_in": 0.3,
+      "old_out": 1.1,
+      "new_out": 1.2
+    },
+    {
+      "slug": "z-ai-glm-5-1-tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "old_in": 1.25,
+      "new_in": 1.95,
+      "old_out": 4.0,
+      "new_out": 6.2
+    },
+    {
+      "slug": "google-gemma-4-31b-it-tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "old_in": 0.096,
+      "new_in": 0.095,
+      "old_out": 0.296,
+      "new_out": 0.29
+    },
+    {
+      "slug": "tencent-hy4-1-flash-tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "old_in": 0.15,
+      "new_in": 0.6,
+      "old_out": 0.6,
+      "new_out": 2.4
+    },
+    {
+      "slug": "moonshotai-kimi-pro-latest-tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "old_in": 4.0,
+      "new_in": 2.7,
+      "old_out": 20.0,
+      "new_out": 13.5
     }
   ],
   "new_urls": [
-    "https://hffhhf.github.io/ai-cost-radar/model/moonshotai-kimi-k3-2-flash/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/moonshotai-kimi-k3-2-flash/",
-    "https://hffhhf.github.io/ai-cost-radar/model/tencent-hy4-1-flash-tee/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/tencent-hy4-1-flash-tee/"
+    "https://hffhhf.github.io/ai-cost-radar/model/meta-muse-glimmer-1-5-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/meta-muse-glimmer-1-5-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/qwen-qwen3-coder-next-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/qwen-qwen3-coder-next-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/deepseek-deepseek-v3-2-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/deepseek-deepseek-v3-2-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/qwen-qwen3-vl-30b-a3b-instruct-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/qwen-qwen3-vl-30b-a3b-instruct-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/openai-gpt-oss-120b-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/openai-gpt-oss-120b-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/qwen-qwen3-30b-a3b-instruct-2507-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/qwen-qwen3-30b-a3b-instruct-2507-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/model/mistralai-mistral-nemo-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/mistralai-mistral-nemo-tee/"
   ],
-  "total_models": 482,
+  "total_models": 487,
   "free_models": 18,
-  "model_pages": 964,
+  "model_pages": 974,
   "compare_pages": 240,
   "hub_pages": 96,
-  "total_pages": 1288
+  "total_pages": 1298
 }
