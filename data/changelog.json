@@ -1,77 +1,143 @@
 {
-  "updated_at": "2026-12-31 09:20 UTC",
-  "added_models": [],
+  "updated_at": "2027-01-01 09:42 UTC",
+  "added_models": [
+    {
+      "slug": "z-ai-glm-5-4-tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "input_per_m": 1.4,
+      "output_per_m": 4.4
+    }
+  ],
   "price_changes": [
     {
-      "slug": "qwen-qwen4-35b-a3b",
-      "name": "Qwen: Qwen4 35B A3B",
-      "old_in": 0.06,
-      "new_in": 0.02,
-      "old_out": 0.36,
-      "new_out": 0.15
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "old_in": 0.3,
+      "new_in": 0.15,
+      "old_out": 1.2,
+      "new_out": 0.6
     },
     {
       "slug": "amazon-ergo-1-0-batch",
       "name": "Amazon Ergo (batch)",
-      "old_in": 0.496,
-      "new_in": 0.468,
-      "old_out": 1.451,
-      "new_out": 1.403
+      "old_in": 0.468,
+      "new_in": 0.409,
+      "old_out": 1.403,
+      "new_out": 1.226
     },
     {
-      "slug": "qwen-qwen3-8-27b-batch",
-      "name": "Qwen: Qwen3.8 27B (batch)",
-      "old_in": 0.16,
-      "new_in": 0.12,
-      "old_out": 2.0,
-      "new_out": 1.5
-    },
-    {
-      "slug": "deepseek-deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "old_in": 0.9,
-      "new_in": 1.3,
-      "old_out": 1.7,
-      "new_out": 2.6
-    },
-    {
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "old_in": 0.075,
-      "new_in": 0.0455,
-      "old_out": 0.225,
-      "new_out": 0.221
-    },
-    {
-      "slug": "google-gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "old_in": 0.064,
-      "new_in": 0.059,
-      "old_out": 0.108,
-      "new_out": 0.098
-    },
-    {
-      "slug": "qwen-qwen3-30b-a3b-instruct-2507",
-      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "old_in": 0.09,
-      "new_in": 0.1,
-      "old_out": 0.3,
-      "new_out": 0.32
-    },
-    {
-      "slug": "google-gemma-3-4b-it",
-      "name": "Google: Gemma 3 4B",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
       "old_in": 0.05,
-      "new_in": 0.04,
-      "old_out": 0.1,
-      "new_out": 0.05
+      "new_in": 0.13,
+      "old_out": 0.24,
+      "new_out": 0.59
+    },
+    {
+      "slug": "google-gemini-3-8-flash-batch",
+      "name": "Google: Gemini 3.8 Flash (batch)",
+      "old_in": 0.375,
+      "new_in": 0.75,
+      "old_out": 1.875,
+      "new_out": 3.75
+    },
+    {
+      "slug": "google-gemini-3-8-flash",
+      "name": "Google: Gemini 3.8 Flash",
+      "old_in": 0.825,
+      "new_in": 1.65,
+      "old_out": 4.125,
+      "new_out": 8.25
+    },
+    {
+      "slug": "google-gemini-3-7-flash-batch",
+      "name": "Google: Gemini 3.7 Flash (batch)",
+      "old_in": 0.375,
+      "new_in": 0.75,
+      "old_out": 1.875,
+      "new_out": 3.75
+    },
+    {
+      "slug": "google-gemini-3-7-flash",
+      "name": "Google: Gemini 3.7 Flash",
+      "old_in": 0.75,
+      "new_in": 1.5,
+      "old_out": 3.75,
+      "new_out": 7.5
+    },
+    {
+      "slug": "google-gemini-3-6-flash-batch",
+      "name": "Google: Gemini 3.6 Flash (batch)",
+      "old_in": 0.375,
+      "new_in": 0.75,
+      "old_out": 1.875,
+      "new_out": 3.75
+    },
+    {
+      "slug": "google-gemini-3-6-flash",
+      "name": "Google: Gemini 3.6 Flash",
+      "old_in": 0.75,
+      "new_in": 1.5,
+      "old_out": 3.75,
+      "new_out": 7.5
+    },
+    {
+      "slug": "qwen-qwen3-6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "old_in": 0.45,
+      "new_in": 0.32,
+      "old_out": 3.2,
+      "new_out": 3.2
+    },
+    {
+      "slug": "qwen-qwen3-5-27b",
+      "name": "Qwen: Qwen3.5-27B",
+      "old_in": 0.26,
+      "new_in": 0.195,
+      "old_out": 2.6,
+      "new_out": 1.56
+    },
+    {
+      "slug": "openai-gpt-oss-safeguard-20b",
+      "name": "OpenAI: gpt-oss-safeguard-20b",
+      "old_in": 0.17,
+      "new_in": 0.07,
+      "old_out": 0.36,
+      "new_out": 0.2
+    },
+    {
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "old_in": 0.125,
+      "new_in": 0.26,
+      "old_out": 0.4,
+      "new_out": 1.0
+    },
+    {
+      "slug": "deepseek-deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "old_in": 0.3,
+      "new_in": 0.15,
+      "old_out": 1.2,
+      "new_out": 0.6
+    },
+    {
+      "slug": "z-ai-glm-latest-tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "old_in": 1.8,
+      "new_in": 1.4,
+      "old_out": 5.75,
+      "new_out": 4.4
     }
   ],
-  "new_urls": [],
-  "total_models": 482,
+  "new_urls": [
+    "https://hffhhf.github.io/ai-cost-radar/model/z-ai-glm-5-4-tee/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/z-ai-glm-5-4-tee/"
+  ],
+  "total_models": 480,
   "free_models": 18,
-  "model_pages": 964,
+  "model_pages": 960,
   "compare_pages": 240,
-  "hub_pages": 96,
-  "total_pages": 1288
+  "hub_pages": 94,
+  "total_pages": 1282
 }
