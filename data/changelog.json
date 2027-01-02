@@ -1,143 +1,79 @@
 {
-  "updated_at": "2027-01-01 09:42 UTC",
+  "updated_at": "2027-01-02 09:03 UTC",
   "added_models": [
     {
-      "slug": "z-ai-glm-5-4-tee",
-      "name": "Z.ai: GLM 5.4 (TEE)",
-      "input_per_m": 1.4,
-      "output_per_m": 4.4
+      "slug": "river-river-1-base",
+      "name": "River: River-1 Base",
+      "input_per_m": 0.5,
+      "output_per_m": 2.5
+    },
+    {
+      "slug": "upstage-solar-mini4",
+      "name": "Upstage: Solar Mini 4",
+      "input_per_m": 0.05,
+      "output_per_m": 0.2
     }
   ],
   "price_changes": [
     {
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "old_in": 0.3,
-      "new_in": 0.15,
-      "old_out": 1.2,
-      "new_out": 0.6
+      "slug": "mistralai-mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "old_in": 0.042,
+      "new_in": 0.084,
+      "old_out": 0.12,
+      "new_out": 0.24
     },
     {
-      "slug": "amazon-ergo-1-0-batch",
-      "name": "Amazon Ergo (batch)",
-      "old_in": 0.468,
-      "new_in": 0.409,
-      "old_out": 1.403,
-      "new_out": 1.226
-    },
-    {
-      "slug": "deepseek-deepseek-v4-1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "old_in": 0.05,
-      "new_in": 0.13,
+      "slug": "mistralai-mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "old_in": 0.084,
+      "new_in": 0.168,
       "old_out": 0.24,
-      "new_out": 0.59
+      "new_out": 0.48
     },
     {
-      "slug": "google-gemini-3-8-flash-batch",
-      "name": "Google: Gemini 3.8 Flash (batch)",
-      "old_in": 0.375,
-      "new_in": 0.75,
-      "old_out": 1.875,
-      "new_out": 3.75
+      "slug": "z-ai-glm-5-1",
+      "name": "Z.ai: GLM 5.1",
+      "old_in": 1.95,
+      "new_in": 1.19,
+      "old_out": 6.2,
+      "new_out": 3.74
     },
     {
-      "slug": "google-gemini-3-8-flash",
-      "name": "Google: Gemini 3.8 Flash",
-      "old_in": 0.825,
-      "new_in": 1.65,
-      "old_out": 4.125,
-      "new_out": 8.25
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "old_in": 0.0455,
+      "new_in": 0.032878,
+      "old_out": 0.221,
+      "new_out": 0.120553
     },
     {
-      "slug": "google-gemini-3-7-flash-batch",
-      "name": "Google: Gemini 3.7 Flash (batch)",
-      "old_in": 0.375,
-      "new_in": 0.75,
-      "old_out": 1.875,
-      "new_out": 3.75
-    },
-    {
-      "slug": "google-gemini-3-7-flash",
-      "name": "Google: Gemini 3.7 Flash",
-      "old_in": 0.75,
-      "new_in": 1.5,
-      "old_out": 3.75,
-      "new_out": 7.5
-    },
-    {
-      "slug": "google-gemini-3-6-flash-batch",
-      "name": "Google: Gemini 3.6 Flash (batch)",
-      "old_in": 0.375,
-      "new_in": 0.75,
-      "old_out": 1.875,
-      "new_out": 3.75
-    },
-    {
-      "slug": "google-gemini-3-6-flash",
-      "name": "Google: Gemini 3.6 Flash",
-      "old_in": 0.75,
-      "new_in": 1.5,
-      "old_out": 3.75,
-      "new_out": 7.5
-    },
-    {
-      "slug": "qwen-qwen3-6-27b",
-      "name": "Qwen: Qwen3.6 27B",
-      "old_in": 0.45,
-      "new_in": 0.32,
-      "old_out": 3.2,
-      "new_out": 3.2
-    },
-    {
-      "slug": "qwen-qwen3-5-27b",
-      "name": "Qwen: Qwen3.5-27B",
-      "old_in": 0.26,
-      "new_in": 0.195,
-      "old_out": 2.6,
-      "new_out": 1.56
-    },
-    {
-      "slug": "openai-gpt-oss-safeguard-20b",
-      "name": "OpenAI: gpt-oss-safeguard-20b",
-      "old_in": 0.17,
-      "new_in": 0.07,
-      "old_out": 0.36,
-      "new_out": 0.2
-    },
-    {
-      "slug": "reflection-beam-1-0-501b-a23b",
-      "name": "Reflection: Beam 1.0 501B A23B",
-      "old_in": 0.125,
-      "new_in": 0.26,
-      "old_out": 0.4,
-      "new_out": 1.0
-    },
-    {
-      "slug": "deepseek-deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "old_in": 0.3,
+      "slug": "qwen-qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+      "old_in": 0.07,
       "new_in": 0.15,
-      "old_out": 1.2,
+      "old_out": 0.28,
       "new_out": 0.6
     },
     {
-      "slug": "z-ai-glm-latest-tee",
-      "name": "Z.ai: GLM Latest (TEE)",
-      "old_in": 1.8,
-      "new_in": 1.4,
-      "old_out": 5.75,
-      "new_out": 4.4
+      "slug": "meta-llama-llama-3-1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "old_in": 0.02,
+      "new_in": 0.05,
+      "old_out": 0.04,
+      "new_out": 0.08
     }
   ],
   "new_urls": [
-    "https://hffhhf.github.io/ai-cost-radar/model/z-ai-glm-5-4-tee/",
-    "https://hffhhf.github.io/ai-cost-radar/zh/model/z-ai-glm-5-4-tee/"
+    "https://hffhhf.github.io/ai-cost-radar/model/river-river-1-base/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/river-river-1-base/",
+    "https://hffhhf.github.io/ai-cost-radar/model/upstage-solar-mini4/",
+    "https://hffhhf.github.io/ai-cost-radar/zh/model/upstage-solar-mini4/"
   ],
-  "total_models": 480,
+  "total_models": 482,
   "free_models": 18,
-  "model_pages": 960,
+  "model_pages": 964,
   "compare_pages": 240,
   "hub_pages": 94,
-  "total_pages": 1282
+  "total_pages": 1286
 }
